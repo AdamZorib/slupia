@@ -118,7 +118,7 @@ List gończy podał, że ma jasne włosy, niebieskie oczy, czerwoną wzorzystą 
 
 W grudniu 1871 roku było tu 502 mieszkańców: 251 mężczyzn i 251 kobiet, 262 ewangelików i 240 katolików. Spośród starszych niż dziesięć lat 326 umiało czytać i pisać, a 43 nie. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
-Katolicy mieli kościół na miejscu. Ewangelicy od dawna chodzili do Myśligoszczy. W 1870 roku wpisano ich do tamtej parafii na stałe. [32](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+Katolicy mieli kościół na miejscu. Ewangelicy od dawna chodzili do [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). W 1870 roku wpisano ich do tamtej parafii na stałe. [32](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
 ## 1871–1918 · Trzeci raz przy stole
 
@@ -166,7 +166,7 @@ W tym samym roku robotnik Gabriel przewoził świnie i zakaził sobie rękę. 
 
 ### Kolejka na papierze
 
-Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez Dębnicę, Mosiny i Steinborn aż do Jastrowia. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/) i Steinborn aż do Jastrowia. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ![Gwiazda](assets/mapa1938.webp)
 
@@ -230,7 +230,7 @@ Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2
 
 ### Dziś
 
-W 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Radny mówił wtedy, że Słupia jest drugą co do wielkości wsią gminy, po Starym Gronowie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
+W 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Radny mówił wtedy, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
 
 ## Kalendarium
 
@@ -317,9 +317,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1847 | 342 | 50 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=63) |
-| przed 1868 | 469 | Liczba z książki wydanej w 1868 roku, ze starszego liczenia. 64 domy. [31](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| przed 1867 | 469 | Druk z 1868 roku. 64 domy. [31](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
 | 1867 | 524 | Spis z 3 grudnia. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 502 | 68 domów. 301 osób urodziło się na miejscu. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 502 | 68 domów. 262 ewangelików, 240 katolików. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 573 | 75 domów. 344 ewangelików, 229 katolików. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 595 | Najwięcej w znanych spisach. 329 ewangelików, 266 katolików. [44](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 554 | 74 domy. 301 ewangelików, 253 katolików. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
@@ -406,7 +406,7 @@ W 1696 roku chłopi ze Słupi musieli uprawiać tu kawałek folwarku. [20](htt
 
 Tu urodziła się Karoline Schröder. [29](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
-**Kroniki okolicy** [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Słupi z mapy
 
