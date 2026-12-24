@@ -332,6 +332,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 569 | Spis powszechny. Cała gmina. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 539 | Spis powszechny. Cała gmina. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 96 rodzin | 75 polskich i 21 ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
+| 2002 | 401 | Spis powszechny. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie) |
 | 2011 | 410 | Spis powszechny. [3](https://citypopulation.de/en/poland/localities/pomorskie/debrzno/0743830__s%C5%82upia/) |
 | 2021 | 377 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie) |
 
@@ -367,7 +368,7 @@ W niemieckich wykazach szukaj zestawu *Steinborn, Kreis Schlochau*. Miejscowoś
 
 W 1910 roku katolicy należeli do parafii w Debrznie, po niemiecku Preußisch Friedland, a ewangelicy do Myśligoszczy, po niemiecku Marienfelde. Urząd stanu cywilnego był w Mosinach, po niemiecku Mossin. [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -693,7 +694,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Steinborn: 1925: 563, 1933: 569, 1939: 539. — Sprawdzono ze źródłem · XII 2026
 
-77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+77. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie) · PL  
+   Mieszkańcy w spisach powszechnych: 401 w 2002 roku i 377 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
