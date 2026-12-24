@@ -52,6 +52,8 @@ Sołtys dostał cztery łany, część kar sądowych i prawo do ryb ze stawu w 
 
 W XVI wieku starosta oddał kościół swojemu ewangelickiemu kaznodziei. W 1609 roku wrócił do katolików. [11](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) Od 1617 roku należy do parafii w Debrznie. [13](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Dzisiejszy, szachulcowy, jest z 1736 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
 
+Kościół miał kolejno trzech patronów. W 1695 roku był to święty Łukasz. Słownik z 1892 roku podaje świętego Jana Chrzciciela. Dziś patronem jest święty Michał. Dlaczego się zmieniali, nie wiemy. [14](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491) [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
+
 ### Krawcy z listami
 
 W 1664 roku królewscy urzędnicy opisali wieś po wojnie. Dawniej było osiemnastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur), teraz dziewięciu i pół, bo jeden miał połowę gospodarstwa. Sześciu innych „przedtem gburami bywało”. Teraz nie mieli koni ani wołów i pracowali tylko rękami. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
@@ -118,7 +120,7 @@ Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [26
 
 ### Złodziejskie gniazdo
 
-Zimą 1894 roku we wsi ginęły rzeczy. Tuż przed sylwestrem żandarm Maaser z Debrzna znalazł kryjówkę. Były w niej jęczmień, owies, kury i torf. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230)
+Zimą 1894 roku we wsi ginęły rzeczy. Tuż przed sylwestrem żandarm Maaser z Debrzna znalazł kryjówkę. Były w niej jęczmień, owies, kury i torf. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
 
 ### Trzeci głos
 
@@ -132,7 +134,7 @@ Landrat stał tuż obok. Był kandydatem i zarazem szefem Fedtkego. „Całkiem
 
 ### Robotnik Gabriel
 
-W tym samym roku robotnik Gabriel skaleczył rękę przy przewożeniu świń. Nie zadbał o nią na czas i zmarł przed Bożym Narodzeniem. Zostawił żonę, sześcioro małych dzieci i 78-letniego ojca. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368)
+W tym samym roku robotnik Gabriel skaleczył rękę przy przewożeniu świń. Nie zadbał o nią na czas i zmarł przed Bożym Narodzeniem. Zostawił żonę, sześcioro małych dzieci i 78-letniego ojca. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up)
 
 ## 1918–1945 · Czarny dym
 
@@ -218,7 +220,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1878** — Śmierć po kłótni przy rozbiórce szkoły. [24](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167)
 
-**29 XII 1894** — Gazeta pisze o złodziejskiej kryjówce. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230)
+**29 XII 1894** — Gazeta pisze o złodziejskiej kryjówce. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
 
 **1895** — Zander i bydło bez nazwisk. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
 
@@ -472,8 +474,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 26. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) · DE  
    Emil Zander, gospodarz i przełożony gminy w Steinbornie, urzędnikiem stanu cywilnego okręgu Mossin. — Tekst rozpoznany maszynowo · XII 2026
 
-27. [Der Gesellige, 1 I 1895, nr 1](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230) · DE  
-   Korespondencja z 29 XII 1894: żandarm Maaser likwiduje złodziejską kryjówkę w Steinbornie. — Tekst rozpoznany maszynowo · XII 2026
+27. [Der Gesellige, 1 I 1895, nr 1](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up) · DE  
+   Korespondencja z 29 XII 1894: żandarm Maaser likwiduje złodziejską kryjówkę w Steinbornie. — Odczyt ze skanu · XII 2026
 
 28. [Der Gesellige, 1 V 1895, nr 101](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331) · DE  
    Zebranie towarzystwa rolniczego w Człuchowie: wniosek Zandera ze Steinbornu, maszyna do czyszczenia zboża dla Steinbornu. — Tekst rozpoznany maszynowo · XII 2026
@@ -484,8 +486,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 30. [Druki pruskiej Izby Deputowanych, protest przeciw wyborom w okręgu Konitz z 3 XI 1898](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) · DE  
    Część III, punkt 2: elektor Fedtke, przełożony gminy Steinborn. — Odczyt ze skanu · XII 2026
 
-31. [Der Gesellige, 28 XII 1898, nr 303](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) · DE  
-   Śmierć robotnika Gabriela ze Steinbornu wskutek zakażenia ręki. — Tekst rozpoznany maszynowo · XII 2026
+31. [Der Gesellige, 28 XII 1898, nr 303](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up) · DE  
+   Śmierć robotnika Gabriela ze Steinbornu wskutek zakażenia ręki. — Odczyt ze skanu · XII 2026
 
 32. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
    Nr 81 w tabeli powiatu Schlochau. — Odczyt ze skanu · XII 2026
