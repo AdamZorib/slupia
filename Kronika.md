@@ -406,7 +406,7 @@ W 1696 roku chłopi ze Słupi musieli uprawiać tu kawałek folwarku. [20](htt
 
 Tu urodziła się Karoline Schröder. [29](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
-**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Słupi z mapy
 
