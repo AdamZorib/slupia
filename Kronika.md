@@ -328,6 +328,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 595 | Najwięcej w znanych spisach. 329 ewangelików, 266 katolików. [47](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 554 | 74 domy. 301 ewangelików, 253 katolików. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 581 | 575 osób mówiło tylko po niemiecku. [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 563 | Spis powszechny. Cała gmina. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 569 | Spis powszechny. Cała gmina. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 539 | Spis powszechny. Cała gmina. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 96 rodzin | 75 polskich i 21 ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
 | 2011 | 410 | Spis powszechny. [3](https://citypopulation.de/en/poland/localities/pomorskie/debrzno/0743830__s%C5%82upia/) |
 | 2021 | 377 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie) |
@@ -364,7 +367,7 @@ W niemieckich wykazach szukaj zestawu *Steinborn, Kreis Schlochau*. Miejscowoś
 
 W 1910 roku katolicy należeli do parafii w Debrznie, po niemiecku Preußisch Friedland, a ewangelicy do Myśligoszczy, po niemiecku Marienfelde. Urząd stanu cywilnego był w Mosinach, po niemiecku Mossin. [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -687,7 +690,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 75. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 88 „Steinborn”: 502 osoby, 68 domów, 262 ewangelików, 240 katolików, 301 urodzonych na miejscu; w 1867 roku 524 osoby. — Sprawdzono na skanie · XII 2026
 
-76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+76. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Steinborn: 1925: 563, 1933: 569, 1939: 539. — Sprawdzono ze źródłem · XII 2026
+
+77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
