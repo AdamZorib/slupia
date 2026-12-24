@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Za duże pole
 
-Słupia leży w gminie Debrzno. Schodzi się tu kilka dróg i z góry wieś wygląda jak gwiazda. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Steinborn, co można przetłumaczyć jako „kamienne źródło”.
+Słupia leży w gminie Debrzno. Schodzi się tu kilka dróg i z góry wieś wygląda jak gwiazda. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Steinborn, co można przetłumaczyć jako „kamienne źródło”.
 
 ### Herburt ze Schildbergu
 
@@ -84,13 +84,13 @@ Coś jednak zostało. Trzeba było uprawić kawałek folwarku w Bukowie, skosi�
 
 ### Rodzina Otto
 
-W 1760 roku sołtysami byli Michael Otto i Balthasar Wagner. Puste gospodarstwa brali nowi osadnicy. [21](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=174) Nazwisko Otto wraca tu przez ponad sto lat. W 1842 roku sołtys Otto został rozjemcą, który godził skłóconych sąsiadów. [27](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=587) W 1884 roku inny Otto dostał dziesięć marek na wystawie w Człuchowie. Jego sąsiad Konitzer dostał trzydzieści. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603)
+W 1760 roku sołtysami byli Michael Otto i Balthasar Wagner. Puste gospodarstwa brali nowi osadnicy. [21](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=174) Nazwisko Otto wraca tu przez ponad sto lat. W 1842 roku sołtys Otto został rozjemcą, który godził skłóconych sąsiadów. [28](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=587) W 1884 roku inny Otto dostał dziesięć marek na wystawie w Człuchowie. Jego sąsiad Konitzer dostał trzydzieści. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603)
 
 ## 1772–1871 · Kobieta w czerwonej sukience
 
 ### Szkoła zamawia kronikę
 
-W 1823 roku wydawca zbierał zamówienia na starą krzyżacką kronikę. Na liście jest „wiejska szkoła w Steinborn”. Podobnie zamówiło ją wiele szkół w okolicy. [24](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Na początku wieku uczył tu Martin Müller, uczeń gimnazjum w Królewcu. [23](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194) Johann Rigalski ze Steinbornu zdał w 1833 roku maturę w Chojnicach i poszedł na studia do Wrocławia. Umarł jako student. [25](https://www.digitale-sammlungen.de/de/view/bsb10013918?page=90)
+W 1823 roku wydawca zbierał zamówienia na starą krzyżacką kronikę. Na liście jest „wiejska szkoła w Steinborn”. Podobnie zamówiło ją wiele szkół w okolicy. [24](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Na początku wieku uczył tu Martin Müller, uczeń gimnazjum w Królewcu. [23](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194) Johann Rigalski ze Steinbornu zdał w 1833 roku maturę w Chojnicach i poszedł na studia do Wrocławia. Umarł jako student. [26](https://www.digitale-sammlungen.de/de/view/bsb10013918?page=90)
 
 ![Wieś na skrzyżowaniu](assets/mapa1800.webp)
 
@@ -98,139 +98,143 @@ Już wtedy drogi schodziły się tu z wielu stron. [22](http://maps.mapywig.org
 
 ### Stodoły
 
-W wykazie z 1840 roku są trzej pogorzelcy ze wsi. Andreas Otto stracił stodołę i dwie stajnie, Franz Berlin i Johann Dittmann po stodole. [26](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249) Czy był to jeden pożar, nie wiemy.
+W wykazie z 1840 roku są trzej pogorzelcy ze wsi. Andreas Otto stracił stodołę i dwie stajnie, Franz Berlin i Johann Dittmann po stodole. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249) Czy był to jeden pożar, nie wiemy.
 
 ![Stodoły i stajnie](assets/ogien1840.webp)
 
-Wykaz odszkodowań: Otto, Berlin i Dittmann. [26](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249)
+Wykaz odszkodowań: Otto, Berlin i Dittmann. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249)
+
+### Chata za sto talarów
+
+Sąd wystawił na licytację chatę wdowy Marii Elisabeth Schmidt. Wyceniono ją na sto talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=38) W 1848 roku dzielono we wsi wspólne grunty. [31](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=410) Osiemnaście lat wcześniej padły tu cztery sztuki bydła. Zabiła je wścieklizna. [25](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=505)
 
 ### Karoline Schröder
 
-Karoline Schröder ze Steinbornu miała 28 lat. Była robotnicą i wdową. W 1856 roku skazano ją na śmierć za udział w morderstwie. 24 listopada 1857 roku uciekła z więzienia w Chojnicach. [29](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
+Karoline Schröder ze Steinbornu miała 28 lat. Była robotnicą i wdową. W 1856 roku skazano ją na śmierć za udział w morderstwie. 24 listopada 1857 roku uciekła z więzienia w Chojnicach. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
 ![„W czerwonej wzorzystej sukience”](assets/list1857.webp)
 
-List gończy w berlińskiej gazecie policyjnej. [29](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
+List gończy w berlińskiej gazecie policyjnej. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
-List gończy podał, że ma jasne włosy, niebieskie oczy, czerwoną wzorzystą sukienkę i taką samą chustkę. [29](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461) Potem go odwołano, bo uciekinierkę złapano. [30](https://www.digitale-sammlungen.de/de/view/bsb10795766?page=1434) Kto zginął i czy wyrok wykonano, nie wiemy.
+List gończy podał, że ma jasne włosy, niebieskie oczy, czerwoną wzorzystą sukienkę i taką samą chustkę. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461) Potem go odwołano, bo uciekinierkę złapano. [33](https://www.digitale-sammlungen.de/de/view/bsb10795766?page=1434) Kto zginął i czy wyrok wykonano, nie wiemy.
 
 ### Pół na pół
 
-W grudniu 1871 roku było tu 502 mieszkańców: 251 mężczyzn i 251 kobiet, 262 ewangelików i 240 katolików. Spośród starszych niż dziesięć lat 326 umiało czytać i pisać, a 43 nie. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+W grudniu 1871 roku było tu 502 mieszkańców: 251 mężczyzn i 251 kobiet, 262 ewangelików i 240 katolików. Spośród starszych niż dziesięć lat 326 umiało czytać i pisać, a 43 nie. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
-Katolicy mieli kościół na miejscu. Ewangelicy od dawna chodzili do [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). W 1870 roku wpisano ich do tamtej parafii na stałe. [32](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+Katolicy mieli kościół na miejscu. Ewangelicy od dawna chodzili do [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). W 1870 roku wpisano ich do tamtej parafii na stałe. [35](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
 ## 1871–1918 · Trzeci raz przy stole
 
 ### Stara szkoła
 
-Latem 1878 roku robotnicy rozbierali starą szkołę. Zaczęli się kłócić. Podobno poszło o to, że i [wójt](https://adamzorib.github.io/czarne/slownik.html#gmina), i nauczyciel są katolikami. Ewangelicki robotnik uderzył katolickiego w czoło. Tamten zmarł przed upływem 48 godzin. [33](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167)
+Latem 1878 roku robotnicy rozbierali starą szkołę. Zaczęli się kłócić. Podobno poszło o to, że i [wójt](https://adamzorib.github.io/czarne/slownik.html#gmina), i nauczyciel są katolikami. Ewangelicki robotnik uderzył katolickiego w czoło. Tamten zmarł przed upływem 48 godzin. [36](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167)
 
 ![Wieść z powiatu człuchowskiego](assets/gazeta1878.webp)
 
-Relacja katolickiej gazety, lipiec 1878 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167)
+Relacja katolickiej gazety, lipiec 1878 roku. [36](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167)
 
-Opisała to gazeta katolicka, więc znamy tylko głos jednej strony. Winiła wspólną szkołę dla obu wyznań. Dawniej, pisała, każde miało swoją i był spokój. [33](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167) Szkoła została wspólna. W 1887 roku miała 110 dzieci i dwóch nauczycieli: ewangelika Glashagena i katolika Hoffmanna. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+Opisała to gazeta katolicka, więc znamy tylko głos jednej strony. Winiła wspólną szkołę dla obu wyznań. Dawniej, pisała, każde miało swoją i był spokój. [36](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167) Szkoła została wspólna. W 1887 roku miała 110 dzieci i dwóch nauczycieli: ewangelika Glashagena i katolika Hoffmanna. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
 ### Jedna wieś, dwie nazwy
 
-W 1885 roku zbierano po domach pieniądze na nowy szpital w Chojnicach. Tutaj zebrano 46 marek i 95 fenigów. Niemiecka gazeta napisała przy tej kwocie „Steinborn”. [36](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) Polska, trzy dni później: „Szemborno”. [37](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15)
+W 1885 roku zbierano po domach pieniądze na nowy szpital w Chojnicach. Tutaj zebrano 46 marek i 95 fenigów. Niemiecka gazeta napisała przy tej kwocie „Steinborn”. [39](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) Polska, trzy dni później: „Szemborno”. [40](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15)
 
 ### Emil Zander
 
-Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [38](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W 1895 roku zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
+Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [41](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W 1895 roku zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
 
 ### Złodziejskie gniazdo
 
-Zimą 1894 roku we wsi ginęły rzeczy. Tuż przed sylwestrem żandarm Maaser z Debrzna znalazł kryjówkę. Były w niej jęczmień, owies, kury i torf. Jeden człowiek trafił do więzienia w Debrznie. Drugi, mieszkaniec wsi, został na wolności. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
+Zimą 1894 roku we wsi ginęły rzeczy. Tuż przed sylwestrem żandarm Maaser z Debrzna znalazł kryjówkę. Były w niej jęczmień, owies, kury i torf. Jeden człowiek trafił do więzienia w Debrznie. Drugi, mieszkaniec wsi, został na wolności. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
 
 ![„Złodziejskie gniazdo”](assets/zlodzieje1894.webp)
 
-Notatka z gazety w Grudziądzu. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
+Notatka z gazety w Grudziądzu. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
 
 ### Trzeci głos
 
-3 listopada 1898 roku w Chojnicach wybierano posłów. Głosowało się na głos. Fedtke, naczelnik gminy, dwa razy zawołał z miejsca nazwisko księdza Gehrta. Kandydat, [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) Kersten, i jego zwolennicy głośno w to wątpili. Kazano mu podejść do stołu. [46](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+3 listopada 1898 roku w Chojnicach wybierano posłów. Głosowało się na głos. Fedtke, naczelnik gminy, dwa razy zawołał z miejsca nazwisko księdza Gehrta. Kandydat, [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) Kersten, i jego zwolennicy głośno w to wątpili. Kazano mu podejść do stołu. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 ![„Zastraszony i zmieszany”](assets/wybory1898.webp)
 
-Opis głosowania Fedtkego, punkt 2. Fragment protestu wyborczego. [46](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+Opis głosowania Fedtkego, punkt 2. Fragment protestu wyborczego. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-Landrat stał tuż obok. Był kandydatem i zarazem szefem Fedtkego. „Całkiem zastraszony i zmieszany”, Fedtke za trzecim razem powiedział: Kersten. [46](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Tak to opisali przeciwnicy landrata.
+Landrat stał tuż obok. Był kandydatem i zarazem szefem Fedtkego. „Całkiem zastraszony i zmieszany”, Fedtke za trzecim razem powiedział: Kersten. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Tak to opisali przeciwnicy landrata.
 
-Był to może ten sam Fedtke, który dwanaście lat wcześniej kupił we wsi gospodarstwo za 66 tysięcy marek. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_239_139746)
+Był to może ten sam Fedtke, który dwanaście lat wcześniej kupił we wsi gospodarstwo za 66 tysięcy marek. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_239_139746)
 
 ### Robotnik Gabriel
 
-W tym samym roku robotnik Gabriel przewoził świnie i zakaził sobie rękę. Nie zadbał o to na czas i zmarł tuż przed Bożym Narodzeniem. Zostawił żonę, sześcioro małych dzieci i 78-letniego ojca. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up)
+W tym samym roku robotnik Gabriel przewoził świnie i zakaził sobie rękę. Nie zadbał o to na czas i zmarł tuż przed Bożym Narodzeniem. Zostawił żonę, sześcioro małych dzieci i 78-letniego ojca. [50](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up)
 
 ### Kolejka na papierze
 
-Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/) i Steinborn aż do Jastrowia. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/) i Steinborn aż do Jastrowia. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ![Gwiazda](assets/mapa1938.webp)
 
-Steinborn na mapie 1∶25 000. Drogi rozchodzą się na wszystkie strony. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Steinborn na mapie 1∶25 000. Drogi rozchodzą się na wszystkie strony. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ## 1918–1945 · Czarny dym
 
 ### Prawie w Polsce
 
-W 1919 roku projekt granicy biegł na zachód od Steinbornu. [50](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Wieś byłaby wtedy w Polsce. Ostatecznie została w Niemczech.
+W 1919 roku projekt granicy biegł na zachód od Steinbornu. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Wieś byłaby wtedy w Polsce. Ostatecznie została w Niemczech.
 
 ### Dwóch nauczycieli
 
-W 1927 roku wspólna szkoła miała 65 uczniów i dwóch nauczycieli. Jeden był ewangelikiem, drugi katolikiem. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+W 1927 roku wspólna szkoła miała 65 uczniów i dwóch nauczycieli. Jeden był ewangelikiem, drugi katolikiem. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
 ![„Steinborn, wspólna”](assets/szkola1927.webp)
 
-Szkoła w spisie szkół. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+Szkoła w spisie szkół. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
 ### Weteran
 
-26 marca 1930 roku zmarł Kasimir Warmbier. Miał 84 lata i pamiętał wojnę z Francją z 1870 roku. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
+26 marca 1930 roku zmarł Kasimir Warmbier. Miał 84 lata i pamiętał wojnę z Francją z 1870 roku. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
 
 ### Luty 1945
 
-„Widzieliśmy w Steinbornie i w stronę Mossina czarne chmury dymu”, wspominał jeden ze świadków. [54](https://archive.org/details/pommern1945eines0000lind) W książce o tych walkach mowa jest o zaciętym, daremnym oporze. [54](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk podaje, że wieś zajęto 24 lutego. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Losów mieszkańców jeszcze nie znamy. Przy kościele przetrwał pomnik poległych w pierwszej wojnie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503)
+„Widzieliśmy w Steinbornie i w stronę Mossina czarne chmury dymu”, wspominał jeden ze świadków. [57](https://archive.org/details/pommern1945eines0000lind) W książce o tych walkach mowa jest o zaciętym, daremnym oporze. [57](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk podaje, że wieś zajęto 24 lutego. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Losów mieszkańców jeszcze nie znamy. Przy kościele przetrwał pomnik poległych w pierwszej wojnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503)
 
 ## Od 1945 · Żonaci kontra kawalerowie
 
 ### Dziewięćdziesiąt sześć rodzin
 
-We wrześniu 1947 roku mieszkało tu 75 rodzin polskich i 21 ukraińskich. Te drugie przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W kościele w Słupi odprawia dziś także parafia greckokatolicka. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
+We wrześniu 1947 roku mieszkało tu 75 rodzin polskich i 21 ukraińskich. Te drugie przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W kościele w Słupi odprawia dziś także parafia greckokatolicka. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
 
 ### Błoto po osie
 
-Na początku 1965 roku do Strzeczony nie było dobrej drogi. Na przedwiośniu i jesienią na trzech kilometrach „topią się wozy w błocie aż po osie”, zapisał reporter. Obie wsie postanowiły pomóc przy budowie drogi: zwieźć kamienie z pól, wykopać rowy i wyciąć 150 drzew. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
+Na początku 1965 roku do Strzeczony nie było dobrej drogi. Na przedwiośniu i jesienią na trzech kilometrach „topią się wozy w błocie aż po osie”, zapisał reporter. Obie wsie postanowiły pomóc przy budowie drogi: zwieźć kamienie z pól, wykopać rowy i wyciąć 150 drzew. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
 
 ### Dwie obory
 
-W 1968 roku budowlani z Chojnic postawili w [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) oborę na 180 krów w pół roku. „Rekordowe tempo”, chwaliła gazeta. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Rok później przypomniała inną oborę w Słupi. Ta „zawaliła się po 4 latach”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213) W 1972 roku gazeta porównała dwie maszyny do usuwania obornika. Jedna działała od lat. Druga popsuła się „po kilku godzinach”. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71439)
+W 1968 roku budowlani z Chojnic postawili w [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) oborę na 180 krów w pół roku. „Rekordowe tempo”, chwaliła gazeta. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Była to pierwsza w województwie obora „typu toruńskiego”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615) Rok później przypomniała inną oborę w Słupi. Ta „zawaliła się po 4 latach”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213) W 1972 roku gazeta porównała dwie maszyny do usuwania obornika. Jedna działała od lat. Druga popsuła się „po kilku godzinach”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71439)
 
 ### Janina Topór
 
-Janina Topór pracowała w tym PGR dwadzieścia lat. W 1973 roku opowiadała, co się zmieniło: nowe domy, wodociągi, łazienki. „Wszyscy kupują lodówki, pralki, telewizory”. Wytknęła też sąsiadom „brzydotę zaniedbanych obejść, bałagan i nieporządek”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
+Janina Topór pracowała w tym PGR dwadzieścia lat. W 1973 roku opowiadała, co się zmieniło: nowe domy, wodociągi, łazienki. „Wszyscy kupują lodówki, pralki, telewizory”. Wytknęła też sąsiadom „brzydotę zaniedbanych obejść, bałagan i nieporządek”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
 
 ### Koło Gospodyń
 
-W 2006 roku Koło Gospodyń Wiejskich skończyło czterdzieści lat. Przez 39 z nich prowadziła je Lucyna Krampikowska. Kiedyś było w nim pięćdziesiąt kobiet. Urządzały zabawy i wycieczki, sprowadzały dla wsi kaczki, kury i indyki. Miały też zespół Słupianki. „Mamy strój, a nie ma chętnych, aby pośpiewać”, martwiła się przewodnicząca. Chętnie oddałaby już urząd. Bała się tylko, że wtedy koło się rozpadnie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
+W 2006 roku Koło Gospodyń Wiejskich skończyło czterdzieści lat. Przez 39 z nich prowadziła je Lucyna Krampikowska. Kiedyś było w nim pięćdziesiąt kobiet. Urządzały zabawy i wycieczki, sprowadzały dla wsi kaczki, kury i indyki. Miały też zespół Słupianki. „Mamy strój, a nie ma chętnych, aby pośpiewać”, martwiła się przewodnicząca. Chętnie oddałaby już urząd. Bała się tylko, że wtedy koło się rozpadnie. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
 
-Koło się nie rozpadło. Jego wyrób, „Stulinki Słupianki”, dostał w grudniu 2007 roku tytuł lokalnej marki. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504) W 2009 roku Słupianki śpiewały u siebie, na gminnych dożynkach. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
+Koło się nie rozpadło. Jego wyrób, „Stulinki Słupianki”, dostał w grudniu 2007 roku tytuł lokalnej marki. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504) W 2009 roku Słupianki śpiewały u siebie, na gminnych dożynkach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
 
 ### Plastikowym nożem
 
-W 1984 roku Słupia zmierzyła się ze Strzeczoną w turnieju wsi. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W 2005 roku przyjechali goście z Myśligoszczy i Boboszewa. Panowie obierali ziemniaki plastikowymi nożami, a panie wbijały gwoździe. Młodzi strażacy polewali publiczność wodą. W przeciąganiu liny drużyna Słupi była nie do pokonania. Potem, już poza konkursem, grano w siatkówkę. Wygrała Myśligoszcz. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+W 1984 roku Słupia zmierzyła się ze Strzeczoną w turnieju wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W 2005 roku przyjechali goście z Myśligoszczy i Boboszewa. Panowie obierali ziemniaki plastikowymi nożami, a panie wbijały gwoździe. Młodzi strażacy polewali publiczność wodą. W przeciąganiu liny drużyna Słupi była nie do pokonania. Potem, już poza konkursem, grano w siatkówkę. Wygrała Myśligoszcz. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
 ### Boisko
 
-Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2009 roku wyszli na nie „niemal wszyscy mieszkańcy”. Wyrywali krzaki i kosili trawę. Po kilku dniach sołtys Zbigniew Żugaj zwałował płytę własnym ciągnikiem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
+Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2009 roku wyszli na nie „niemal wszyscy mieszkańcy”. Wyrywali krzaki i kosili trawę. Po kilku dniach sołtys Zbigniew Żugaj zwałował płytę własnym ciągnikiem. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
-11 lipca zagrano pierwsze od lat mecze. Żonaci wygrali z kawalerami 7:3. Potem Słupia zagrała z Myśligoszczą w siatkówkę. Tym razem wygrali gospodarze. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
+11 lipca zagrano pierwsze od lat mecze. Żonaci wygrali z kawalerami 7:3. Potem Słupia zagrała z Myśligoszczą w siatkówkę. Tym razem wygrali gospodarze. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
 ### Dziś
 
-W 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Radny mówił wtedy, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
+W 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Radny mówił wtedy, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
 
 ## Kalendarium
 
@@ -264,49 +268,49 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła zamawia krzyżacką kronikę. [24](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
-**24 XI 1857** — Karoline Schröder ucieka z więzienia. [29](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
+**24 XI 1857** — Karoline Schröder ucieka z więzienia. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
-**8 VIII 1870** — Ewangelicy zostają wpisani do parafii w Myśligoszczy. [32](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+**8 VIII 1870** — Ewangelicy zostają wpisani do parafii w Myśligoszczy. [35](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
-**1 XII 1871** — Spis: tyle samo mężczyzn i kobiet, po 251. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+**1 XII 1871** — Spis: tyle samo mężczyzn i kobiet, po 251. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
-**VII 1878** — Śmierć po kłótni przy rozbiórce szkoły. [33](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167)
+**VII 1878** — Śmierć po kłótni przy rozbiórce szkoły. [36](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167)
 
-**X 1885** — Składka: raz „Steinborn”, raz „Szemborno”. [36](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) [37](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15)
+**X 1885** — Składka: raz „Steinborn”, raz „Szemborno”. [39](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) [40](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15)
 
-**29 XII 1894** — Żandarm odkrywa złodziejską kryjówkę. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
+**29 XII 1894** — Żandarm odkrywa złodziejską kryjówkę. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
 
-**1895** — Zander i bydło bez nazwisk. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
+**1895** — Zander i bydło bez nazwisk. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
 
-**X 1898** — Plan lokalnej kolei przez wieś. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302)
+**X 1898** — Plan lokalnej kolei przez wieś. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302)
 
-**3 XI 1898** — Fedtke głosuje trzy razy. [46](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+**3 XI 1898** — Fedtke głosuje trzy razy. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-**1919** — Projekt granicy na zachód od wsi. [50](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212)
+**1919** — Projekt granicy na zachód od wsi. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212)
 
-**1 V 1927** — 65 uczniów i dwóch nauczycieli. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+**1 V 1927** — 65 uczniów i dwóch nauczycieli. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
-**26 III 1930** — Umiera weteran Kasimir Warmbier. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
+**26 III 1930** — Umiera weteran Kasimir Warmbier. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
 
-**24 II 1945** — Wieś zajmuje radziecka 19. armia. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**24 II 1945** — Wieś zajmuje radziecka 19. armia. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-**14 IX 1947** — 75 rodzin polskich i 21 ukraińskich. [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 75 rodzin polskich i 21 ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**I 1965** — Plan wspólnej drogi do Strzeczony. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
+**I 1965** — Plan wspólnej drogi do Strzeczony. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
 
-**VII–XII 1968** — Obora na 180 krów w pół roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
+**VII–XII 1968** — Obora na 180 krów w pół roku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
-**IV 1973** — Janina Topór opowiada o PGR. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
+**IV 1973** — Janina Topór opowiada o PGR. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
 
-**VII 2005** — Turniej wsi: ziemniaki obierane plastikowym nożem. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+**VII 2005** — Turniej wsi: ziemniaki obierane plastikowym nożem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
-**VII 2006** — Czterdzieści lat Koła Gospodyń. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
+**VII 2006** — Czterdzieści lat Koła Gospodyń. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
 
-**17 XII 2007** — „Stulinki Słupianki” zostają lokalną marką. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
+**17 XII 2007** — „Stulinki Słupianki” zostają lokalną marką. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
 
-**11 VII 2009** — Pierwsze od lat mecze na boisku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
+**11 VII 2009** — Pierwsze od lat mecze na boisku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
-**IX 2009** — Gminne dożynki w Słupi. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
+**IX 2009** — Gminne dożynki w Słupi. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
 
 ## Liczby, nazwy, osoby
 
@@ -316,15 +320,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1847 | 342 | 50 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=63) |
-| przed 1867 | 469 | Druk z 1868 roku. 64 domy. [31](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
-| 1867 | 524 | Spis z 3 grudnia. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 502 | 68 domów. 262 ewangelików, 240 katolików. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1885 | 573 | 75 domów. 344 ewangelików, 229 katolików. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
-| 1895 | 595 | Najwięcej w znanych spisach. 329 ewangelików, 266 katolików. [44](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
-| 1905 | 554 | 74 domy. 301 ewangelików, 253 katolików. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
-| 1910 | 581 | 575 osób mówiło tylko po niemiecku. [49](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1947 | 96 rodzin | 75 polskich i 21 ukraińskich. [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
+| 1847 | 342 | 50 domów. [30](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=63) |
+| przed 1867 | 469 | Druk z 1868 roku. 64 domy. [34](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1867 | 524 | Spis z 3 grudnia. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 502 | 68 domów. 262 ewangelików, 240 katolików. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1885 | 573 | 75 domów. 344 ewangelików, 229 katolików. [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 595 | Najwięcej w znanych spisach. 329 ewangelików, 266 katolików. [47](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 554 | 74 domy. 301 ewangelików, 253 katolików. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 581 | 575 osób mówiło tylko po niemiecku. [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1947 | 96 rodzin | 75 polskich i 21 ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
 | 2011 | 410 | Spis powszechny. [3](https://citypopulation.de/en/poland/localities/pomorskie/debrzno/0743830__s%C5%82upia/) |
 | 2021 | 377 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie) |
 
@@ -358,9 +362,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Steinborn, Kreis Schlochau*. Miejscowości o tej nazwie było wiele. Stare polskie zapisy to Sztynborn, Sztemborna i Szemborno. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491) [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-W 1910 roku katolicy należeli do parafii w Debrznie, po niemiecku Preußisch Friedland, a ewangelicy do Myśligoszczy, po niemiecku Marienfelde. Urząd stanu cywilnego był w Mosinach, po niemiecku Mossin. [49](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+W 1910 roku katolicy należeli do parafii w Debrznie, po niemiecku Preußisch Friedland, a ewangelicy do Myśligoszczy, po niemiecku Marienfelde. Urząd stanu cywilnego był w Mosinach, po niemiecku Mossin. [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [72](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -372,7 +376,7 @@ Dotknij punktu na mapie, aby poznać jego związek ze Słupią. Możesz przełą
 
 ### Słupia (Steinborn)
 
-Wieś na zbiegu kilku dróg. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Wieś na zbiegu kilku dróg. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Strzeczona (Stretzin)
 
@@ -392,11 +396,11 @@ Od 1617 roku katolicka parafia Słupi. [18](https://archive.org/details/dlibra.
 
 ### Myśligoszcz (Marienfelde)
 
-Od 1870 roku parafia tutejszych ewangelików. [32](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+Od 1870 roku parafia tutejszych ewangelików. [35](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
 ### Mosiny (Mossin)
 
-W 1910 roku urząd stanu cywilnego dla Słupi. [49](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+W 1910 roku urząd stanu cywilnego dla Słupi. [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ### Bukowo (Buchholz)
 
@@ -404,7 +408,7 @@ W 1696 roku chłopi ze Słupi musieli uprawiać tu kawałek folwarku. [20](htt
 
 ### Folwark (Düsterbruch)
 
-Tu urodziła się Karoline Schröder. [29](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
+Tu urodziła się Karoline Schröder. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
 **Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -414,35 +418,35 @@ Mapa z 1938 roku. Zaczynamy na środku gwiazdy i idziemy po kolei każdym z 
 
 ### Środek wsi (Dorfmitte)
 
-Tu łączą się drogi z północy, wschodu, zachodu i południa. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Tu łączą się drogi z północy, wschodu, zachodu i południa. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Kościół (Kirche)
 
-Dzisiejszy jest z 1736 roku. Drewniany kościół spłonął w 1414 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie)) [9](https://www.digitale-sammlungen.de/de/view/bsb00066870?page=168) [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Dzisiejszy jest z 1736 roku. Drewniany kościół spłonął w 1414 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie)) [9](https://www.digitale-sammlungen.de/de/view/bsb00066870?page=168) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Droga do Myśligoszczy (Weg nach Marienfelde)
 
-Tędy ewangelicy jeździli do kościoła. [32](https://archive.org/details/pbc.gda.pl.Nr_43_75611) [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Tędy ewangelicy jeździli do kościoła. [35](https://archive.org/details/pbc.gda.pl.Nr_43_75611) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Droga do Debrzna (Weg nach Preußisch Friedland)
 
-W 1695 roku ksiądz przyjeżdżał z Debrzna co drugą niedzielę. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491) [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+W 1695 roku ksiądz przyjeżdżał z Debrzna co drugą niedzielę. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Droga do Strzeczony (Weg nach Stretzin)
 
-W 1965 roku wozy topiły się tu w błocie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+W 1965 roku wozy topiły się tu w błocie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Cmentarz (Friedhof)
 
-Mapa zaznacza go na zachodnim końcu wsi. Drugi leży na północnym skraju. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Mapa zaznacza go na zachodnim końcu wsi. Drugi leży na północnym skraju. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Zagroda wśród pól (zu Steinborn)
 
-Takich gospodarstw poza wsią było wiele. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Takich gospodarstw poza wsią było wiele. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Droga do Mosin (Weg nach Mossin)
 
-Tą drogą jechało się do urzędu stanu cywilnego. [49](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Tą drogą jechało się do urzędu stanu cywilnego. [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ## Steinborn im Kreis Schlochau
 
@@ -450,9 +454,9 @@ Słupia, bis 1945 Steinborn, wird 1358 in der Handfeste von Stretzin erstmals ge
 
 1471 erneuerte der Hauptmann die verlorene Handfeste des Schulzen Hinrich Langkawe. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Die heutige Fachwerkkirche stammt von 1736. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
 
-Einwohner: 502 im Jahr 1871, 573 im Jahr 1885, 595 im Jahr 1895, 554 im Jahr 1905, 581 im Jahr 1910. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [44](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [49](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Einwohner: 502 im Jahr 1871, 573 im Jahr 1885, 595 im Jahr 1895, 554 im Jahr 1905, 581 im Jahr 1910. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [47](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Zur Familienforschung 1910: Standesamt Mossin, evangelisches Kirchspiel Marienfelde, katholisches Kirchspiel Preußisch Friedland. [49](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Zur Familienforschung 1910: Standesamt Mossin, evangelisches Kirchspiel Marienfelde, katholisches Kirchspiel Preußisch Friedland. [52](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ## Źródła i opracowania
 
@@ -530,148 +534,160 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 24. [Lista subskrybentów kroniki Johannesa von Posilge, 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    „Die Dorfschule zu Steinborn” wśród zamawiających. — Tekst rozpoznany maszynowo · XII 2026
 
-25. [Preußische Provinzial-Blätter, 1837 (lista maturzystów z Chojnic)](https://www.digitale-sammlungen.de/de/view/bsb10013918?page=90) · DE  
+25. [Preußische Provinzial-Blätter 4, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=505) · DE  
+   Choroba bydła w Steinbornie, cztery padłe sztuki. — Tekst rozpoznany maszynowo · XII 2026
+
+26. [Preußische Provinzial-Blätter, 1837 (lista maturzystów z Chojnic)](https://www.digitale-sammlungen.de/de/view/bsb10013918?page=90) · DE  
    Johann Rigalski ze Steinbornu, maturzysta z 1833 r., student teologii. — Tekst rozpoznany maszynowo · XII 2026
 
-26. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1840](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249) · DE  
+27. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1840](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249) · DE  
    S. 109: odszkodowania z kasy ogniowej za pożary: Andreas Otto, Franz Berlin, Johann Dittmann. — Odczyt ze skanu · XII 2026
 
-27. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1842](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=587) · DE  
+28. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1842](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=587) · DE  
    Wolny sołtys (Freischulze) Otto rozjemcą dla wiejskiej części parafii Pr. Friedland. — Tekst rozpoznany maszynowo · XII 2026
 
-28. [Spis miejscowości rejencji kwidzyńskiej z danymi z 1847 r.](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=63) · DE  
+29. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1845](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=38) · DE  
+   Licytacja chaty wdowy Marii Elisabeth Schmidt w Steinbornie, wycenionej na 100 talarów. — Tekst rozpoznany maszynowo · XII 2026
+
+30. [Spis miejscowości rejencji kwidzyńskiej z danymi z 1847 r.](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=63) · DE  
    Steinborn: 50 domów, 342 mieszkańców, kościół filialny. — Tekst rozpoznany maszynowo · XII 2026
 
-29. [Königlich Preußisches Central-Polizei-Blatt, 2 XII 1857, nr 4009](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461) · DE  
+31. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1848](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=410) · DE  
+   Podział gruntów wspólnych (Gemeinheitstheilung) w Steinbornie. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [Königlich Preußisches Central-Polizei-Blatt, 2 XII 1857, nr 4009](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461) · DE  
    List gończy za Karoline Schröder z domu Schönrock ze Steinbornu. — Odczyt ze skanu · XII 2026
 
-30. [Amts-Blatt der Kgl. Regierung zu Köslin, 1857](https://www.digitale-sammlungen.de/de/view/bsb10795766?page=1434) · DE  
+33. [Amts-Blatt der Kgl. Regierung zu Köslin, 1857](https://www.digitale-sammlungen.de/de/view/bsb10795766?page=1434) · DE  
    Odwołanie listu gończego za Schroeder z domu Schoenrock „aus Steinborn bei Pr. Friedland”. — Tekst rozpoznany maszynowo · XII 2026
 
-31. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) · DE  
+34. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) · DE  
    S. 144–145, nr 302. — Odczyt ze skanu · XII 2026
 
-32. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1870, nr 43](https://archive.org/details/pbc.gda.pl.Nr_43_75611) · DE  
+35. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1870, nr 43](https://archive.org/details/pbc.gda.pl.Nr_43_75611) · DE  
    Dokument z 14 VII i 8 VIII 1870 o wcieleniu ewangelików ze Steinbornu i Mossina do kościoła w Marienfelde. — Tekst rozpoznany maszynowo · XII 2026
 
-33. [Germania (Berlin), dodatek do nr 172, 1878](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167) · DE  
+36. [Germania (Berlin), dodatek do nr 172, 1878](https://www.digitale-sammlungen.de/de/view/bsb11362591?page=167) · DE  
    List „Aus dem Kreise Schlochau, 24. Juli” za gazetą „Westpreußisches Volksblatt”. — Odczyt ze skanu · XII 2026
 
-34. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+37. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    S. 160–161, nr 78. — Odczyt ze skanu · XII 2026
 
-35. [Danziger Zeitung, 20 VI 1884, nr 14682](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603) · DE  
+38. [Danziger Zeitung, 20 VI 1884, nr 14682](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603) · DE  
    Wystawa zwierząt w Człuchowie: nagrody dla Konitzera (30 marek) i Otto (10 marek) ze Steinbornu. — Tekst rozpoznany maszynowo · XII 2026
 
-36. [Westpreußisches Volksblatt, 24 X 1885](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) · DE  
+39. [Westpreußisches Volksblatt, 24 X 1885](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) · DE  
    Kolekta domowa: Steinborn 46,95 marki. Ta sama lista po polsku w „Pielgrzymie” z 27 X 1885: „Szemborno 46,95”. — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Pielgrzym, 27 X 1885, nr 127](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15) · PL  
+40. [Pielgrzym, 27 X 1885, nr 127](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15) · PL  
    Lista składek: „Szemborno 46,95. Strzeczona 52,…”. — Tekst rozpoznany maszynowo · XII 2026
 
-38. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) · DE  
+41. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) · DE  
    Emil Zander, gospodarz i przełożony gminy w Steinbornie, urzędnikiem stanu cywilnego okręgu Mossin. — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Thorner Presse, październik 1886, nr 239](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_239_139746) · DE  
+42. [Thorner Presse, październik 1886, nr 239](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_239_139746) · DE  
    Korespondencja z Pr. Friedland z 10 X: Gustav Fedtke kupuje gospodarstwo Augusta Kuchenbeckera w Steinbornie za 66 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
-40. [Sprawozdanie o rolnictwie Prus Zachodnich, 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) · DE  
+43. [Sprawozdanie o rolnictwie Prus Zachodnich, 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) · DE  
    Wykaz stacji buhajów: Steinborn, Zander, 1887, 300 marek. — Tekst rozpoznany maszynowo · XII 2026
 
-41. [Schematyzm szkolny Prus Zachodnich, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) · DE  
+44. [Schematyzm szkolny Prus Zachodnich, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) · DE  
    Steinborn: szkoła wspólna, dwie klasy, 110 dzieci; Karl Glashagen i Franz Hoffmann. — Tekst rozpoznany maszynowo · XII 2026
 
-42. [Der Gesellige, 1 I 1895, nr 1](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up) · DE  
+45. [Der Gesellige, 1 I 1895, nr 1](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up) · DE  
    Korespondencja z 29 XII 1894: żandarm Maaser likwiduje złodziejską kryjówkę w Steinbornie. — Odczyt ze skanu · XII 2026
 
-43. [Der Gesellige, 1 V 1895, nr 101](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331) · DE  
+46. [Der Gesellige, 1 V 1895, nr 101](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331) · DE  
    Zebranie towarzystwa rolniczego w Człuchowie: wniosek Zandera ze Steinbornu, maszyna do czyszczenia zboża dla Steinbornu. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+47. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
    S. 158–159, nr 78. — Odczyt ze skanu · XII 2026
 
-45. [Der Gesellige, 14 X 1898, nr 241](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) · DE  
+48. [Der Gesellige, 14 X 1898, nr 241](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) · DE  
    Plan kolejki Schlochau–Jastrow przez Damnitz, Mossin, Steinborn i Schildberg. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Druki pruskiej Izby Deputowanych, protest przeciw wyborom w okręgu Konitz z 3 XI 1898](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) · DE  
+49. [Druki pruskiej Izby Deputowanych, protest przeciw wyborom w okręgu Konitz z 3 XI 1898](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) · DE  
    Część III, punkt 2: elektor Fedtke, przełożony gminy Steinborn. — Odczyt ze skanu · XII 2026
 
-47. [Der Gesellige, 28 XII 1898, nr 303](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up) · DE  
+50. [Der Gesellige, 28 XII 1898, nr 303](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up) · DE  
    Śmierć robotnika Gabriela ze Steinbornu wskutek zakażenia ręki. — Odczyt ze skanu · XII 2026
 
-48. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+51. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
    Nr 81 w tabeli powiatu Schlochau. — Odczyt ze skanu · XII 2026
 
-49. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+52. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
    S. 54–55, nr 81. — Odczyt ze skanu · XII 2026
 
-50. [Akty i dokumenty dotyczące sprawy granic Polski na konferencji pokojowej](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) · PL  
+53. [Akty i dokumenty dotyczące sprawy granic Polski na konferencji pokojowej](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) · PL  
    S. 50: linia graniczna „na zachód od … Friedland, Steinborn”. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
+54. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
    S. 78, nr 415. — Odczyt ze skanu · XII 2026
 
-52. [Ostland, 11 IV 1930](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739) · DE  
+55. [Ostland, 11 IV 1930](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739) · DE  
    Zmarł Kasimir Warmbier ze Steinbornu, weteran wojny 1870/71. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Meßtischblatt 1∶25 000, arkusz 2469 Pr. Friedland, 1938](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) · MAPA  
+56. [Meßtischblatt 1∶25 000, arkusz 2469 Pr. Friedland, 1938](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) · MAPA  
    Wieś na zbiegu kilku dróg, ułożonych jak gwiazda, wybudowania „zu Steinborn”. — Odczyt ze skanu · XII 2026
 
-54. [H. Lindenblatt, Pommern 1945](https://archive.org/details/pommern1945eines0000lind) · DE  
+57. [H. Lindenblatt, Pommern 1945](https://archive.org/details/pommern1945eines0000lind) · DE  
    Podtytuł rozdziału: „Entschlossener Widerstand bei Steinborn/Mossin — vergeblich”. Dostępny tylko fragment w wyszukiwarce. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+58. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 238, tabela 1, stan na 14 IX 1947: Słupia, 75 rodzin polskich i 21 ukraińskich, 21,9 procent. — Odczyt ze skanu · XII 2026
 
-56. [Głos Słupski, styczeń 1965, nr 4 (3831)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) · PL  
+59. [Głos Słupski, styczeń 1965, nr 4 (3831)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) · PL  
    Reportaż ze Strzeczony: droga do Słupi, na której „topią się wozy w błocie aż po osie”. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Głos Koszaliński, 20 III 1969, nr 68 (5111)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) · PL  
+60. [Głos Słupski, marzec 1969, nr 56 (5099)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615) · PL  
+   Pierwszą w województwie oborę „typu toruńskiego” zbudowano w 1968 r. w PGR Słupia. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Głos Koszaliński, 20 III 1969, nr 68 (5111)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) · PL  
    Budowlani z Chojnic postawili oborę na 180 krów w PGR Słupia od lipca do grudnia 1968 r. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Głos Koszaliński, 6 II 1970, nr 37 (5430)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213) · PL  
+62. [Głos Koszaliński, 6 II 1970, nr 37 (5430)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213) · PL  
    Typowa obora w PGR Słupia zawaliła się po czterech latach. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Głos Słupski, 26 I 1972, nr 26 (6147)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71439) · PL  
+63. [Głos Słupski, 26 I 1972, nr 26 (6147)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71439) · PL  
    Dwa zgarniacze obornika w PGR Słupia: bydgoski działa od lat, czaplinecki popsuł się po kilku godzinach. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Głos Koszaliński, kwiecień 1973, nr 96 (6583)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514) · PL  
+64. [Głos Koszaliński, kwiecień 1973, nr 96 (6583)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514) · PL  
    Sylwetka Janiny Topór, robotnicy z PGR Słupia. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Głos Pomorza, 1984, nr 152 (10278)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) · PL  
+65. [Głos Pomorza, 1984, nr 152 (10278)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) · PL  
    Turniej wsi Słupia–Strzeczona w Święto Ludowe. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944) · PL  
+66. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944) · PL  
    Turniej sołecki w Słupi z gośćmi z Myśligoszczy i Boboszewa. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Dziennik Bałtycki, dodatek człuchowski, 21 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625) · PL  
+67. [Dziennik Bałtycki, dodatek człuchowski, 21 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625) · PL  
    Czterdziestolecie Koła Gospodyń Wiejskich w Słupi, zespół Słupianki. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Dziennik Człuchowski, 25 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504) · PL  
+68. [Dziennik Człuchowski, 25 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504) · PL  
    „Stulinki Słupianki” z Koła Gospodyń w Słupi laureatem konkursu Marka Lokalna Naszyjnik Północy. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Dziennik Człuchowski, 18 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503) · PL  
+69. [Dziennik Człuchowski, 18 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503) · PL  
    Trasa rowerowa: kościół i pomnik poległych w I wojnie światowej w Słupi. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Dziennik Bałtycki, dodatek człuchowski, 24 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) · PL  
+70. [Dziennik Bałtycki, dodatek człuchowski, 24 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) · PL  
    Mieszkańcy odnawiają boisko; dawny klub LZS „Błękitni” Słupia. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Dziennik Bałtycki, dodatek człuchowski, 11 IX 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455) · PL  
+71. [Dziennik Bałtycki, dodatek człuchowski, 11 IX 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455) · PL  
    Gminne dożynki przy świetlicy w Słupi. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Dziennik Bałtycki, dodatek człuchowski, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
+72. [Dziennik Bałtycki, dodatek człuchowski, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
    Rozmowa o parafii w Debrznie: w kościele w Słupi odnowiono ołtarz i ambonę, wymieniono okna. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Dziennik Bałtycki, dodatek człuchowski, 12 XI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) · PL  
+73. [Dziennik Bałtycki, dodatek człuchowski, 12 XI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) · PL  
    Kanalizacja dla Słupi, Myśligoszczy i Boboszewa. — Tekst rozpoznany maszynowo · XII 2026
 
-70. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+74. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+75. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 88 „Steinborn”: 502 osoby, 68 domów, 262 ewangelików, 240 katolików, 301 urodzonych na miejscu; w 1867 roku 524 osoby. — Sprawdzono na skanie · XII 2026
 
-72. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
