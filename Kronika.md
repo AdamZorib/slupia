@@ -50,7 +50,7 @@ W 1471 roku do starosty przyszedł sołtys Hinrich Langkawe z zaprzysiężony
 
 Nowy przywilej dla sołtysa, wydanie drukowane. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Sołtys dostał cztery łany, część kar sądowych i prawo do ryb ze stawu w [Chrząstowie](https://adamzorib.github.io/chrzastowo/). Tylko małą siecią i tylko „na swój stół”. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1474 roku Słupi i pięciu innym wsiom kazano mleć zboże u Hansa Schofusa, młynarza w Blumfelde. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Siedemnaście lat później Słupia musiała już mleć w Chrząstowie. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1635 roku zamek ugodził się z młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom ze Słupi za pół zwykłej miarki, a każdy gospodarz dawał za to trzy korce żyta na rok. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Sołtys dostał cztery łany, część kar sądowych i prawo do ryb ze stawu w [Chrząstowie](https://adamzorib.github.io/chrzastowo/). Tylko małą siecią i tylko „na swój stół”. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1474 roku Słupi i pięciu innym wsiom kazano mleć zboże u Hansa Schofusa, młynarza w Blumfelde. To najpewniej dzisiejsze Niwy. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Siedemnaście lat później Słupia musiała już mleć w Chrząstowie. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1635 roku zamek ugodził się z młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom ze Słupi za pół zwykłej miarki, a każdy gospodarz dawał za to trzy korce żyta na rok. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 W 1570 roku wieś miała kościół, dwie karczmy i jednego rzemieślnika. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
 
@@ -106,7 +106,7 @@ Wykaz odszkodowań: Otto, Berlin i Dittmann. [28](https://www.digitale-sammlung
 
 ### Chata za sto talarów
 
-Sąd wystawił na licytację chatę wdowy Marii Elisabeth Schmidt. Wyceniono ją na sto talarów. [30](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=38) W 1848 roku dzielono we wsi wspólne grunty. [32](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=410) Osiemnaście lat wcześniej padły tu cztery sztuki bydła. Zabiła je wścieklizna. [26](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=505)
+W połowie lat czterdziestych XIX wieku sąd wystawił na licytację chatę wdowy Marii Elisabeth Schmidt. Wyceniono ją na sto talarów. [30](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=38) W 1848 roku dzielono we wsi wspólne grunty. [32](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=410) Osiemnaście lat wcześniej padły tu cztery sztuki bydła. Zabiła je wścieklizna. [26](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=505)
 
 ### Karoline Schröder
 
@@ -166,7 +166,7 @@ Był to może ten sam Fedtke, który dwanaście lat wcześniej kupił we wsi gos
 
 ### Robotnik Gabriel
 
-W tym samym roku robotnik Gabriel przewoził świnie i zakaził sobie rękę. Nie zadbał o to na czas i zmarł tuż przed Bożym Narodzeniem. Zostawił żonę, sześcioro małych dzieci i 78-letniego ojca. [51](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up)
+W 1898 roku robotnik Gabriel przewoził świnie i zakaził sobie rękę. Nie zadbał o to na czas i zmarł tuż przed Bożym Narodzeniem. Zostawił żonę, sześcioro małych dzieci i 78-letniego ojca. [51](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up)
 
 ### Kolejka na papierze
 
@@ -210,7 +210,7 @@ Na początku 1965 roku do Strzeczony nie było dobrej drogi. Na przedwiośniu i
 
 ### Dwie obory
 
-W 1968 roku budowlani z Chojnic postawili w [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) oborę na 180 krów w pół roku. „Rekordowe tempo”, chwaliła gazeta. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Była to pierwsza w województwie obora „typu toruńskiego”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615) Rok później przypomniała inną oborę w Słupi. Ta „zawaliła się po 4 latach”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213) W 1972 roku gazeta porównała dwie maszyny do usuwania obornika. Jedna działała od lat. Druga popsuła się „po kilku godzinach”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71439)
+W 1968 roku budowlani z Chojnic postawili w [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) oborę na 180 krów w pół roku. „Rekordowe tempo”, chwaliła gazeta. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Była to pierwsza w województwie obora „typu toruńskiego”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615) W 1970 roku gazeta przypomniała inną oborę w Słupi. Ta „zawaliła się po 4 latach”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213) W 1972 roku gazeta porównała dwie maszyny do usuwania obornika. Jedna działała od lat. Druga popsuła się „po kilku godzinach”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71439)
 
 ### Janina Topór
 
@@ -234,7 +234,7 @@ Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2
 
 ### Dziś
 
-W 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Radny mówił wtedy, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
+W 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [2](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
 
 ## Kalendarium
 
