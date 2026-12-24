@@ -80,7 +80,7 @@ Było też dwóch krawców. Szyli dla zamkowej służby i „z listami chodzil
 
 Umowa zamku z chłopami, wydanie drukowane. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Coś jednak zostało. Trzeba było uprawić kawałek folwarku w Bukowie, skosić łąkę, obrobić len, strzyc owce i dać snopy na dachy. Każdy musiał też trzy razy pojechać do Gdańska. Dwóch ludzi musiało być zawsze gotowych do wielkiej sieci na ryby. Kto wynajmował ziemię, płacił dwadzieścia [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) kary. Sołtysi mieli pilnować, żeby nikt nie niszczył domów i stodół, tylko je naprawiał. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Coś jednak zostało. Trzeba było uprawić kawałek folwarku w [Bukowie](https://adamzorib.github.io/bukowo/), skosić łąkę, obrobić len, strzyc owce i dać snopy na dachy. Każdy musiał też trzy razy pojechać do Gdańska. Dwóch ludzi musiało być zawsze gotowych do wielkiej sieci na ryby. Kto wynajmował ziemię, płacił dwadzieścia [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) kary. Sołtysi mieli pilnować, żeby nikt nie niszczył domów i stodół, tylko je naprawiał. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Rodzina Otto
 
@@ -414,7 +414,7 @@ W 1696 roku chłopi ze Słupi musieli uprawiać tu kawałek folwarku. [21](htt
 
 Tu urodziła się Karoline Schröder. [33](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
-**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Słupi z mapy
 
