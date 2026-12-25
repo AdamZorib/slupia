@@ -84,7 +84,7 @@ Coś jednak zostało. Trzeba było uprawić kawałek folwarku w [Bukowie](https:
 
 ### Rodzina Otto
 
-W 1760 roku sołtysami byli Michael Otto i Balthasar Wagner. Puste gospodarstwa brali nowi osadnicy. [21](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=174) Nazwisko Otto wraca tu przez ponad sto lat. W 1842 roku sołtys Otto został rozjemcą, który godził skłóconych sąsiadów. [28](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=587) W 1884 roku inny Otto dostał dziesięć marek na wystawie w Człuchowie. Jego sąsiad Konitzer dostał trzydzieści. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603)
+W 1760 roku sołtysami byli Michael Otto i Balthasar Wagner. Puste gospodarstwa brali nowi osadnicy. [21](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=174) Nazwisko Otto wraca tu przez ponad sto lat. W 1842 roku sołtys Otto został rozjemcą, który godził skłóconych sąsiadów. [28](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=587) W 1884 roku inny Otto dostał na wystawie w Człuchowie dziesięć marek za młodego konia. Jego sąsiad Konitzer dostał trzydzieści. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603)
 
 ## 1772–1871 · Kobieta w czerwonej sukience
 
@@ -163,6 +163,12 @@ Zimą 1894 roku we wsi ginęły rzeczy. Tuż przed sylwestrem żandarm Maaser z
 ![„Złodziejskie gniazdo”](assets/zlodzieje1894.webp)
 
 Notatka z gazety w Grudziądzu. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
+
+### Gospodarz był na weselu
+
+27 lipca 1896 roku gospodarza Siega nie było w domu. Pojechał z drugim synem pod Wałcz, na wesele najstarszego syna. Wieczorem w zagrodzie Musolfa pod wsią zapaliła się pełna stodoła. Wiatr przeniósł ogień na budynki Siega, oddalone o jakieś 250 kroków. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1)
+
+Spłonęły stodoła i stajnie, trzy konie, trzy sztuki bydła, wszystkie świnie i pół zbioru żyta. Dom był już nadpalony, ale go uratowano. Gospodarz Afheldt kilka razy wchodził do stajni pełnych dymu i odwiązywał zwierzęta. Wyciągnięto jeszcze trzy konie i cztery sztuki bydła. Bydło trzeba było jednak dobić. Szybko przyjechała straż z Debrzna i gazeta ją pochwaliła. Budynki były ubezpieczone nisko, a zwierzęta i sprzęty wcale. Od czego zapaliła się stodoła, nie wiadomo. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1)
 
 ### Trzeci głos
 
@@ -254,7 +260,7 @@ W 1968 roku budowlani z Chojnic postawili w [PGR](https://adamzorib.github.io
 
 ### Janina Topór
 
-Janina Topór pracowała w tym PGR dwadzieścia lat. W 1973 roku opowiadała, co się zmieniło: nowe domy, wodociągi, łazienki. „Wszyscy kupują lodówki, pralki, telewizory”. Wytknęła też sąsiadom „brzydotę zaniedbanych obejść, bałagan i nieporządek”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
+W 1973 roku kobieta, która pracowała w tym PGR od dwudziestu lat, opowiadała, co się zmieniło: nowe domy, wodociągi, łazienki. „Wszyscy kupują lodówki, pralki, telewizory”. Dodała, że trzeba jeszcze uczulić ludzi na „brzydotę zaniedbanych obejść, bałagan i nieporządek”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
 
 ### Koło Gospodyń
 
@@ -324,6 +330,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1895** — Zander i bydło bez nazwisk. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
 
+**27 VII 1896** — Ogień niszczy zagrodę, gdy gospodarz jest na weselu syna. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1)
+
 **X 1898** — Plan lokalnej kolei przez wieś. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302)
 
 **3 XI 1898** — Fedtke głosuje trzy razy. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
@@ -346,7 +354,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII–XII 1968** — Obora na 180 krów w pół roku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
-**IV 1973** — Janina Topór opowiada o PGR. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
+**IV 1973** — Pracownica opowiada o PGR. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
 
 **VII 2005** — Turniej wsi: ziemniaki obierane plastikowym nożem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
@@ -790,6 +798,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Stenogramy pruskiej Izby Poselskiej, 1899, t. 1, spis posłów, s. XXX](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) · DE  
    Landrat Kersten: wybór unieważniony 21 marca 1899 roku, wybrany ponownie 5 czerwca. — Odczyt ze skanu · XII 2026
+
+92. [Der Gesellige (Grudziądz), nr 177, 30 VII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1) · DE  
+   Pożar u Musolfa i Siega w zagrodach pod Steinborn, 27 lipca. Koniec wiadomości na następnej stronie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
