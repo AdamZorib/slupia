@@ -170,6 +170,16 @@ Notatka z gazety w Grudziądzu. [45](https://archive.org/details/kpbc.umk.pl.K
 
 Spłonęły stodoła i stajnie, trzy konie, trzy sztuki bydła, wszystkie świnie i pół zbioru żyta. Dom był już nadpalony, ale go uratowano. Gospodarz Afheldt kilka razy wchodził do stajni pełnych dymu i odwiązywał zwierzęta. Wyciągnięto jeszcze trzy konie i cztery sztuki bydła. Bydło trzeba było jednak dobić. Szybko przyjechała straż z Debrzna i gazeta ją pochwaliła. Budynki były ubezpieczone nisko, a zwierzęta i sprzęty wcale. Od czego zapaliła się stodoła, nie wiadomo. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1)
 
+### Trzecia żona
+
+W sierpniu 1896 roku w Chojnicach sądzono robotnika Krumreia ze Słupi. Pierwsza żona umarła. Drugą zostawił w 1880 roku i poszedł w okolice Złotowa. Tam po piętnastu latach ożenił się z wdową, chociaż rozwodu nie miał. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n1)
+
+Sędzia zapytał, dlaczego. Krumrei odpowiedział, że druga żona już go nie chciała. Myślał też, że jeśli małżonkowie żyją osobno dziesięć albo dwanaście lat, to małżeństwo samo się kończy. Dostał rok ciężkiego więzienia. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n1)
+
+### Przed samym weselem
+
+8 listopada 1897 roku spalił się do końca dom zagrodnika Johanna Schlumma. Zginęła większość mebli i wypraw, które przygotowano dla dwóch siostrzenic albo bratanic. Obie niedługo miały wyjść za mąż. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_265_264806/page/n1)
+
 ### Trzeci głos
 
 3 listopada 1898 roku w Chojnicach wybierano posłów. Głosowało się na głos. Fedtke, naczelnik gminy, dwa razy zawołał z miejsca nazwisko księdza Gehrta. Kandydat, [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) Kersten, i jego zwolennicy głośno w to wątpili. Kazano mu podejść do stołu. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
@@ -331,6 +341,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1895** — Zander i bydło bez nazwisk. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
 
 **27 VII 1896** — Ogień niszczy zagrodę, gdy gospodarz jest na weselu syna. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1)
+
+**VIII 1896** — Robotnik Krumrei skazany za podwójne małżeństwo. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n1)
+
+**8 XI 1897** — W pożarze giną wyprawy dwóch narzeczonych. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_265_264806/page/n1)
 
 **X 1898** — Plan lokalnej kolei przez wieś. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302)
 
@@ -801,6 +815,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [Der Gesellige (Grudziądz), nr 177, 30 VII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1) · DE  
    Pożar u Musolfa i Siega w zagrodach pod Steinborn, 27 lipca. Koniec wiadomości na następnej stronie. — Odczyt ze skanu · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 196, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n1) · DE  
+   Wiadomość z Chojnic z 18 sierpnia: robotnik Krumrei ze Steinborn przed sądem — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, Grudziądz, nr 265, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_265_264806/page/n1) · DE  
+   Wiadomość z Człuchowa z 9 listopada: pożar u zagrodnika Schlumma w Steinborn — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
