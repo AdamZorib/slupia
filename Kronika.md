@@ -172,7 +172,7 @@ Notatka z gazety w Grudziądzu. [45](https://archive.org/details/kpbc.umk.pl.K
 
 Opis głosowania Fedtkego, punkt 2. Fragment protestu wyborczego. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-Landrat stał tuż obok. Był kandydatem i zarazem szefem Fedtkego. „Całkiem zastraszony i zmieszany”, Fedtke za trzecim razem powiedział: Kersten. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Tak to opisali przeciwnicy landrata.
+Landrat stał tuż obok. Był kandydatem i zarazem szefem Fedtkego. „Całkiem zastraszony i zmieszany”, Fedtke za trzecim razem powiedział: Kersten. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Tak to opisali przeciwnicy landrata. Komisja sejmu uznała, że to jeszcze nie był niedozwolony nacisk. Znalazła za to inne błędy: źle ogłoszono wynik i niesłusznie skreślono siedemnastu elektorów. [90](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) W marcu 1899 roku sejm unieważnił wybór landrata, ale w czerwcu wybrano go znowu. [91](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
 
 Był to może ten sam Fedtke, który dwanaście lat wcześniej kupił we wsi gospodarstwo za 66 tysięcy marek. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_239_139746)
 
@@ -784,6 +784,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Program progimnazjum w Debrznie (Pr. Friedland), 1910](https://archive.org/details/kpbc.umk.pl.1782_Preusich_Friedland_Konigliches_Progymnasium_zu_1910_001_243533/page/n9) · DE  
    S. 10: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1909/10. — Odczyt ze skanu · XII 2026
+
+90. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2277](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) · DE  
+   Sprawozdanie komisji sejmu. Na s. 2276 o Fedtkem ze Słupi. — Odczyt ze skanu · XII 2026
+
+91. [Stenogramy pruskiej Izby Poselskiej, 1899, t. 1, spis posłów, s. XXX](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) · DE  
+   Landrat Kersten: wybór unieważniony 21 marca 1899 roku, wybrany ponownie 5 czerwca. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
