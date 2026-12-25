@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Za duże pole
 
-Słupia leży w gminie [Debrzno](https://adamzorib.github.io/debrzno/). Schodzi się tu kilka dróg i z góry wieś wygląda jak gwiazda. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Steinborn, co można przetłumaczyć jako „kamienne źródło”.
+Słupia leży w gminie Debrzno. Schodzi się tu kilka dróg i z góry wieś wygląda jak gwiazda. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Steinborn, co można przetłumaczyć jako „kamienne źródło”.
 
 ### Herburt ze Schildbergu
 
@@ -144,6 +144,18 @@ W 1885 roku zbierano po domach pieniądze na nowy szpital w Chojnicach. Tutaj
 
 Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [41](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W 1895 roku zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
 
+### Niedzielne popołudnie
+
+W niedzielę 9 lipca 1893 roku robotnik Johann Schmidt ze Słupi był w [Debrznie](https://adamzorib.github.io/debrzno/). Szły z nim trzy osoby. Przed hotelem Schliewego spotkali trzech parobków, których właśnie wyproszono z gospody Krügera. Jeden z nich, Johann Roß, wymachiwał otwartym nożem i groził, że jeszcze dziś kogoś zakłuje. Rzucił się na Schmidta „bez żadnego powodu”. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4)
+
+Odepchnięto go kilka razy i powalono kijem. Wtedy drugi parobek przewrócił Schmidta, a trzeci kopnął leżącego w twarz. Miał na nogach drewniaki. Roß wstał i kilka razy pchnął Schmidta nożem. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4) Schmidt zmarł jeszcze tego wieczoru. Uchodził za dobrego robotnika. Zostawił żonę i ośmioro dzieci. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1)
+
+![„Uchodził za dobrego robotnika”](assets/schmidt1893.webp)
+
+Wiadomość z Debrzna w gazecie z Grudziądza, 13 lipca 1893 roku. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1)
+
+8 listopada sąd w Chojnicach skazał Johanna Roßa na sześć lat ciężkiego więzienia. Jego brat Ernst i August Wiese dostali po dwa lata. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4) Co stało się z rodziną Schmidta, nie wiemy.
+
 ### Złodziejskie gniazdo
 
 Zimą 1894 roku we wsi ginęły rzeczy. Tuż przed sylwestrem żandarm Maaser z Debrzna znalazł kryjówkę. Były w niej jęczmień, owies, kury i torf. Jeden człowiek trafił do więzienia w Debrznie. Drugi, mieszkaniec wsi, został na wolności. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
@@ -176,6 +188,20 @@ Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez [Dębnicę](ht
 
 Steinborn na mapie 1∶25 000. Drogi rozchodzą się na wszystkie strony. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
+### 181 owiec
+
+W lipcu 1900 roku gazeta z Torunia podała, że piorun zapalił stodołę stojącą w polu. Należała do gospodarza Ignaza Musolfa ze Słupi. Spaliło się w niej 181 owiec. Ubezpieczenie pokryło tylko część szkody. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
+
+![„181 Schafe”](assets/owce1900.webp)
+
+Notatka w gazecie z Torunia, 8 lipca 1900 roku. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
+
+### Miała być teologia
+
+August Otto, najpewniej ze Słupi, zdał maturę w Chojnicach w 1874 roku i wybrał teologię. Dwanaście lat później był nauczycielem w Toruniu. [88](https://archive.org/details/kpbc.umk.pl.567_konitz_programm_1874_210139/page/n53) [86](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
+
+Do szkoły w Debrznie było bliżej. Skończyli ją synowie tutejszych właścicieli: Albert Otto w 1880 roku, Julius Wordelmann w 1882, Arthur Kleps w 1901 i Erwin Kleps w 1910. Arthur chciał pracować w sądzie, a Erwin na kolei. [83](https://archive.org/details/kpbc.umk.pl.1754_Preusich_Friedland_VI__programm_der_1880_001_237053/page/n21) [84](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) [87](https://archive.org/details/kpbc.umk.pl.1774_Preusich_Friedland_Konigliches_Progymnasium_zu_1901_001_243525/page/n11) [89](https://archive.org/details/kpbc.umk.pl.1782_Preusich_Friedland_Konigliches_Progymnasium_zu_1910_001_243533/page/n9) Wordelmann podarował potem szkole pięć książek. [85](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
+
 ## 1918–1945 · Czarny dym
 
 ### Prawie w Polsce
@@ -193,6 +219,20 @@ Szkoła w spisie szkół. [54](https://archive.org/details/dlibra.bibliotekaelb
 ### Weteran
 
 26 marca 1930 roku zmarł Kasimir Warmbier. Miał 84 lata i pamiętał wojnę z Francją z 1870 roku. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
+
+### Doktor Riemer
+
+Dorothea Maria Riemer urodziła się w Słupi 4 grudnia 1914 roku, w czasie wojny. Była pierwszym dzieckiem nauczyciela Ignaza Riemera i Anny z domu Poeplau. Ojca nie mogła pamiętać. Zginął 30 marca 1915 roku nad Rawką, pod Wolą Szydłowiecką. [82](https://archive.org/details/IA41550812_0134/page/n66)
+
+![„Urodziłam się 4 XII 1914 roku w Steinborn”](assets/riemer1940.webp)
+
+Początek życiorysu Marii Riemer, wydrukowanego na końcu jej doktoratu. [82](https://archive.org/details/IA41550812_0134/page/n66)
+
+W 1921 roku matka wyszła za nauczyciela, który uczył w Zehdenick na północ od Berlina. Maria chodziła do szkoły w Słupi, potem w Zehdenick i u urszulanek w Berlinie. Studiowała medycynę. W sierpniu 1939 roku zdała pierwsze egzaminy państwowe. 5 września, cztery dni po wybuchu następnej wojny, minister przyznał jej prawo leczenia. [82](https://archive.org/details/IA41550812_0134/page/n66)
+
+14 października umarła jej matka, a ojczym był w wojsku. Maria zajęła się domem i rodzeństwem. „Z tego powodu nie pracowałam dotąd jako lekarka”, napisała. [82](https://archive.org/details/IA41550812_0134/page/n66)
+
+20 listopada 1940 roku została w Berlinie doktorem medycyny. Na pierwszej stronie pracy podpisała się „Maria Riemer ze Steinbornu (Prusy Zachodnie)”. Poświęciła ją „pamięci moich dobrych rodziców”. [82](https://archive.org/details/IA41550812_0134/page/n66) Co robiła później, nie wiemy.
 
 ### Luty 1945
 
@@ -278,6 +318,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1885** — Składka: raz „Steinborn”, raz „Szemborno”. [39](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) [40](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15)
 
+**9 VII 1893** — Robotnik Johann Schmidt ginie od noża w Debrznie. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4)
+
 **29 XII 1894** — Żandarm odkrywa złodziejską kryjówkę. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
 
 **1895** — Zander i bydło bez nazwisk. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
@@ -285,6 +327,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1898** — Plan lokalnej kolei przez wieś. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302)
 
 **3 XI 1898** — Fedtke głosuje trzy razy. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+
+**VII 1900** — W stodole zapalonej od pioruna ginie 181 owiec. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
+
+**4 XII 1914** — Rodzi się Maria Riemer, późniejsza lekarka. [82](https://archive.org/details/IA41550812_0134/page/n66)
 
 **1919** — Projekt granicy na zachód od wsi. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212)
 
@@ -350,9 +396,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Emil Zander** — naczelnik gminy i urzędnik
 
+**Johann Schmidt** — robotnik, zabity w 1893 roku
+
 **Fedtke** — naczelnik gminy, zmuszony do zmiany głosu
 
 **Gabriel** — robotnik, zmarł w 1898 roku
+
+**Ignaz Musolf** — gospodarz, stracił 181 owiec
+
+**Maria Riemer** — lekarka, córka nauczyciela
 
 **Kasimir Warmbier** — weteran wojny z Francją
 
@@ -699,6 +751,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+79. [Der Gesellige, nr 162, Grudziądz, 13 VII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) · DE  
+   Wiadomość z Debrzna z 10 lipca o śmierci robotnika Schmidta ze Steinbornu. — Odczyt ze skanu · XII 2026
+
+80. [Der Gesellige, nr 265, Grudziądz, 10 XI 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4) · DE  
+   Sąd przysięgłych w Chojnicach, 8 XI 1893: Johann Roß, Ernst Roß i August Wiese. — Odczyt ze skanu · XII 2026
+
+81. [Thorner Presse, nr 157, Toruń, 8 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1) · DE  
+   Pożar stodoły Ignaza Musolfa w Steinborn pod Debrznem. — Odczyt ze skanu · XII 2026
+
+82. [Maria Riemer, „Physikalische Methoden peripherer Gefäßerweiterung”, praca doktorska, Berlin 1940](https://archive.org/details/IA41550812_0134/page/n66) · DE  
+   Strona tytułowa (n0), dedykacja (n2), życiorys (n66). Miejscowość pod Rawką wydrukowano jako „Wola Sciedlowicka”. — Odczyt ze skanu · XII 2026
+
+83. [Program progimnazjum w Debrznie (Pr. Friedland), 1880](https://archive.org/details/kpbc.umk.pl.1754_Preusich_Friedland_VI__programm_der_1880_001_237053/page/n21) · DE  
+   S. 22: tabela egzaminu końcowego, Wielkanoc 1880. — Odczyt ze skanu · XII 2026
+
+84. [Program progimnazjum w Debrznie (Pr. Friedland), 1882](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) · DE  
+   S. 18: tabela egzaminu końcowego, Wielkanoc 1882. — Odczyt ze skanu · XII 2026
+
+85. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15) · DE  
+   S. 16: dary dla szkoły. — Odczyt ze skanu · XII 2026
+
+86. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45) · DE  
+   S. 51: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+87. [Program progimnazjum w Debrznie (Pr. Friedland), 1901](https://archive.org/details/kpbc.umk.pl.1774_Preusich_Friedland_Konigliches_Progymnasium_zu_1901_001_243525/page/n11) · DE  
+   S. 12: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1900/01. — Odczyt ze skanu · XII 2026
+
+88. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1874](https://archive.org/details/kpbc.umk.pl.567_konitz_programm_1874_210139/page/n53) · DE  
+   S. 54: maturzyści, 22 lipca 1874. — Odczyt ze skanu · XII 2026
+
+89. [Program progimnazjum w Debrznie (Pr. Friedland), 1910](https://archive.org/details/kpbc.umk.pl.1782_Preusich_Friedland_Konigliches_Progymnasium_zu_1910_001_243533/page/n9) · DE  
+   S. 10: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1909/10. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
