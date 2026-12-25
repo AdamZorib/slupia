@@ -414,7 +414,7 @@ W 1696 roku chłopi ze Słupi musieli uprawiać tu kawałek folwarku. [21](htt
 
 Tu urodziła się Karoline Schröder. [33](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
-**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Płonica](https://adamzorib.github.io/plonica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Słupi z mapy
 
