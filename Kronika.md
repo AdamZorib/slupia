@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Za duże pole
 
-Słupia leży w gminie Debrzno. Schodzi się tu kilka dróg i z góry wieś wygląda jak gwiazda. [57](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Steinborn, co można przetłumaczyć jako „kamienne źródło”.
+Słupia leży w gminie [Debrzno](https://adamzorib.github.io/debrzno/). Schodzi się tu kilka dróg i z góry wieś wygląda jak gwiazda. [57](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Steinborn, co można przetłumaczyć jako „kamienne źródło”.
 
 ### Herburt ze Schildbergu
 
@@ -414,7 +414,7 @@ W 1696 roku chłopi ze Słupi musieli uprawiać tu kawałek folwarku. [21](htt
 
 Tu urodziła się Karoline Schröder. [33](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
-**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Słupi z mapy
 
