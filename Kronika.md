@@ -56,7 +56,7 @@ W 1570 roku wieś miała kościół, dwie karczmy i jednego rzemieślnika. [1
 
 ### Kościół tam i z powrotem
 
-W XVI wieku starosta Latalski oddał kościół swojemu ewangelickiemu kaznodziei z Człuchowa. Razem z nim jeszcze pięć innych. [16](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W 1609 roku skończyły się w Człuchowie ewangelickie nabożeństwa. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) W 1617 roku dekret włączył kościół w Słupi do katolickiej parafii w Debrznie. [19](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Dzisiejszy, szachulcowy, jest z 1736 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
+W XVI wieku starosta Latalski oddał kościół swojemu ewangelickiemu kaznodziei z [Człuchowa](https://adamzorib.github.io/czluchow/). Razem z nim jeszcze pięć innych. [16](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W 1609 roku skończyły się w Człuchowie ewangelickie nabożeństwa. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) W 1617 roku dekret włączył kościół w Słupi do katolickiej parafii w Debrznie. [19](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Dzisiejszy, szachulcowy, jest z 1736 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
 
 W 1695 roku proboszcz dojeżdżał co drugą niedzielę. Kasy kościoła pilnował sołtys. Kościelny ogród dzierżawił karczmarz Wawrzyniec Bricke, za jeden złoty. Kto uprawiał ziemię proboszcza, płacił od łanu dziesięć złotych, dwie kury i gęś. [20](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491)
 
