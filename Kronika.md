@@ -348,6 +348,10 @@ W 1968 roku budowlani z Chojnic postawili w [PGR](https://adamzorib.github.io
 
 W 1973 roku kobieta, która pracowała w tym PGR od dwudziestu lat, opowiadała, co się zmieniło: nowe domy, wodociągi, łazienki. „Wszyscy kupują lodówki, pralki, telewizory”. Dodała, że trzeba jeszcze uczulić ludzi na „brzydotę zaniedbanych obejść, bałagan i nieporządek”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
 
+### W pierwszej dziesiątce
+
+W październiku 1971 roku gazeta podała wyniki wojewódzkiego konkursu o obronności dla kół Związku Młodzieży Wiejskiej. Koło ze Słupi było w pierwszej dziesiątce. Drugie miejsce zajęła młodzież z Dębnicy. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272) Co trzeba było robić w tym konkursie, pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#kolo1970).
+
 ### Nowy pawilon
 
 Latem 1971 roku szkoła w Słupi była w remoncie. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71093) W sierpniu 1972 roku gazeta podała, że szkoły w Słupi i w Myśligoszczy mają nowe pawilony. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976) W marcu 2003 roku dzieci ze Słupi wożono już do szkoły w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Kiedy zamknięto szkołę w Słupi, nie wiemy.
@@ -489,6 +493,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1965** — Plan wspólnej drogi do Strzeczony. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
 
 **VII–XII 1968** — Obora na 180 krów w pół roku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
+
+**X 1971** — Koło młodzieży w pierwszej dziesiątce konkursu w województwie. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
 
 **VIII 1972** — Gazeta o nowym pawilonie szkoły. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976)
 
@@ -1048,6 +1054,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
    S. 6: plany budowy wiatraków w powiecie, gmina Debrzno. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Głos Koszaliński / Głos Słupski, 11 X 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272) · PL  
+   S. 2: wyniki wojewódzkiego konkursu kół Związku Młodzieży Wiejskiej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
