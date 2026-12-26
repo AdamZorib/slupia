@@ -80,7 +80,7 @@ Było też dwóch krawców. Szyli dla zamkowej służby i „z listami chodzil
 
 Umowa zamku z chłopami, wydanie drukowane. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Coś jednak zostało. Trzeba było uprawić kawałek folwarku w [Bukowie](https://adamzorib.github.io/bukowo/), skosić łąkę, obrobić len, strzyc owce i dać snopy na dachy. Każdy musiał też trzy razy pojechać do Gdańska. Dwóch ludzi musiało być zawsze gotowych do wielkiej sieci na ryby. Nikomu nie wolno było wynajmować swojej ziemi. Groziło za to dwadzieścia [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) kary, bo ziemia od tego niszczała. Sołtysi mieli pilnować, żeby nikt nie niszczył domów i stodół, tylko je naprawiał. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Coś jednak zostało. Trzeba było uprawić kawałek folwarku w Bukowie, skosić łąkę, obrobić len, strzyc owce i dać snopy na dachy. Każdy musiał też trzy razy pojechać do Gdańska. Dwóch ludzi musiało być zawsze gotowych do wielkiej sieci na ryby. Nikomu nie wolno było wynajmować swojej ziemi. Groziło za to dwadzieścia [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) kary, bo ziemia od tego niszczała. Sołtysi mieli pilnować, żeby nikt nie niszczył domów i stodół, tylko je naprawiał. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Rodzina Otto
 
@@ -161,6 +161,8 @@ Wiadomość z Debrzna w gazecie z Grudziądza, 13 lipca 1893 roku. [79](http
 ### Emil Zander
 
 Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [41](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W 1895 roku zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
+
+Wcześniej, w styczniu 1889 roku, Zander ze Słupi, najpewniej ten sam, został zastępcą przewodniczącego w związku rolników ze Słupi, [Mosin](https://adamzorib.github.io/mosiny/) i [Bukowa](https://adamzorib.github.io/bukowo/). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 ### Fałszywa przysięga
 
@@ -1067,6 +1069,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [„Dziennik Bałtycki”, dodatek człuchowski, 7 III 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) · PL  
    W muzeum w Człuchowie są drewniane figurki z kościołów w Słupi i Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W drugim Bukowo, Mosiny i Słupia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
