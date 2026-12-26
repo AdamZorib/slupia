@@ -80,7 +80,7 @@ Było też dwóch krawców. Szyli dla zamkowej służby i „z listami chodzil
 
 Umowa zamku z chłopami, wydanie drukowane. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Coś jednak zostało. Trzeba było uprawić kawałek folwarku w [Bukowie](https://adamzorib.github.io/bukowo/), skosić łąkę, obrobić len, strzyc owce i dać snopy na dachy. Każdy musiał też trzy razy pojechać do Gdańska. Dwóch ludzi musiało być zawsze gotowych do wielkiej sieci na ryby. Kto wynajmował ziemię, płacił dwadzieścia [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) kary. Sołtysi mieli pilnować, żeby nikt nie niszczył domów i stodół, tylko je naprawiał. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Coś jednak zostało. Trzeba było uprawić kawałek folwarku w [Bukowie](https://adamzorib.github.io/bukowo/), skosić łąkę, obrobić len, strzyc owce i dać snopy na dachy. Każdy musiał też trzy razy pojechać do Gdańska. Dwóch ludzi musiało być zawsze gotowych do wielkiej sieci na ryby. Nikomu nie wolno było wynajmować swojej ziemi. Groziło za to dwadzieścia [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) kary, bo ziemia od tego niszczała. Sołtysi mieli pilnować, żeby nikt nie niszczył domów i stodół, tylko je naprawiał. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Rodzina Otto
 
@@ -211,6 +211,10 @@ W lipcu 1900 roku gazeta z Torunia podała, że piorun zapalił stodołę sto
 ![„181 Schafe”](assets/owce1900.webp)
 
 Notatka w gazecie z Torunia, 8 lipca 1900 roku. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
+
+### Lekcja przy armatach
+
+17 września 1900 roku dzieci ze Słupi nie poszły do szkoły. Pod [Debrznem](https://adamzorib.github.io/debrzno/) odbywały się wielkie manewry i nauczyciele odwołali lekcje, żeby uczniowie mogli je zobaczyć. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 ### Miała być teologia
 
@@ -351,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 XI 1898** — Fedtke głosuje trzy razy. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 **VII 1900** — W stodole zapalonej od pioruna ginie 181 owiec. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
+
+**17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 **4 XII 1914** — Rodzi się Maria Riemer, późniejsza lekarka. [82](https://archive.org/details/IA41550812_0134/page/n66)
 
@@ -821,6 +827,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [„Der Gesellige”, Grudziądz, nr 265, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_265_264806/page/n1) · DE  
    Wiadomość z Człuchowa z 9 listopada: pożar u zagrodnika Schlumma w Steinborn — Odczyt ze skanu · XII 2026
+
+95. [„Der Gesellige”, Grudziądz, nr 220, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4) · DE  
+   List czytelnika z Debrzna z 17 września: dzieci ze Słupi mają wolne z powodu manewrów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
