@@ -384,6 +384,10 @@ W 1984 roku Słupia zmierzyła się ze Strzeczoną w turnieju wsi. [65](https
 
 Tego samego roku strażacy ochotnicy ze Słupi byli w zawodach gminy trzeci na cztery drużyny. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) W lipcu 2007 roku gazeta podała, że zajęli drugie miejsce. Wygrało Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
 
+### Studnia z łognistą wodą
+
+Na początku września 2008 roku gazeta opisała gminne dożynki na rynku w Debrznie. Sołtysi piłowali drewno, podnosili worki z ziarnem i „doili” butelkę. Jury obejrzało jedenaście wieńców. Pierwszą nagrodę dostała Słupia za wieniec w kształcie studni z „łognistą wodą”. Proboszcza z Debrzna urzekła, jak powiedział, pomysłowość twórców. Publiczność wolała wieniec z [Uniechowa](https://adamzorib.github.io/uniechow/). [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82575)
+
 ### Boisko
 
 Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2009 roku wyszli na nie „niemal wszyscy mieszkańcy”. Wyrywali krzaki i kosili trawę. Po kilku dniach sołtys Zbigniew Żugaj zwałował płytę własnym ciągnikiem. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
@@ -519,6 +523,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2007** — Strażacy ze Słupi drudzy w gminie. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
 
 **17 XII 2007** — „Stulinki Słupianki” zostają lokalną marką. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
+
+**IX 2008** — Gazeta: wieniec ze Słupi w kształcie studni wygrywa na gminnych dożynkach. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82575)
 
 **II 2009** — Proboszcz boi się używać dzwonu. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343)
 
@@ -1072,6 +1078,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W drugim Bukowo, Mosiny i Słupia. — Odczyt ze skanu · XII 2026
+
+130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82575) · PL  
+   S. 6: relacja z dożynek gminy Debrzno i konkursu wieńców. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
