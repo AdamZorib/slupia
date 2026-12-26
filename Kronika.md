@@ -350,7 +350,11 @@ W 1973 roku kobieta, która pracowała w tym PGR od dwudziestu lat, opowiada�
 
 ### Nowy pawilon
 
-W sierpniu 1972 roku gazeta podała, że szkoły w Słupi i w Myśligoszczy mają nowe pawilony. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976) W marcu 2003 roku dzieci ze Słupi wożono już do szkoły w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Kiedy zamknięto szkołę w Słupi, nie wiemy.
+Latem 1971 roku szkoła w Słupi była w remoncie. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71093) W sierpniu 1972 roku gazeta podała, że szkoły w Słupi i w Myśligoszczy mają nowe pawilony. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976) W marcu 2003 roku dzieci ze Słupi wożono już do szkoły w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Kiedy zamknięto szkołę w Słupi, nie wiemy.
+
+### Dożynki w październiku
+
+W 2005 roku wiejskie dożynki odbyły się w Słupi bardzo późno, najpewniej 1 października. Sołtys tłumaczył, że wcześniej nie było wolnych terminów. Bano się już złej pogody, więc bawiono się w świetlicy, a nie na dworze. Był wieniec i chleb z nowego ziarna. Wystąpiły dzieci i zespoły Słupianki i Gronowianki. Tańce, jak mówił sołtys, skończyły się późno w nocy. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
 
 ### Kwadrans z wertepem
 
@@ -368,7 +372,7 @@ Koło się nie rozpadło. Jego wyrób, „Stulinki Słupianki”, dostał w gru
 
 W 1984 roku Słupia zmierzyła się ze Strzeczoną w turnieju wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W 2005 roku przyjechali goście z Myśligoszczy i Boboszewa. Panowie obierali ziemniaki plastikowymi nożami, a panie wbijały gwoździe. Młodzi strażacy polewali publiczność wodą. W przeciąganiu liny drużyna Słupi była nie do pokonania. Potem, już poza konkursem, grano w siatkówkę. Wygrała Myśligoszcz. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
-W lipcu 2007 roku gazeta podała, że strażacy ochotnicy ze Słupi zajęli drugie miejsce w zawodach gminy. Wygrało Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
+Tego samego roku strażacy ochotnicy ze Słupi byli w zawodach gminy trzeci na cztery drużyny. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) W lipcu 2007 roku gazeta podała, że zajęli drugie miejsce. Wygrało Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
 
 ### Boisko
 
@@ -493,6 +497,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1996** — Pierwsze nabożeństwa greckokatolickie w Słupi. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 **VII 2005** — Turniej wsi: ziemniaki obierane plastikowym nożem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+
+**X 2005** — Gazeta o późnych dożynkach w świetlicy. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
 
 **I 2006** — Młodzi grekokatolicy chodzą z wertepem. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
 
@@ -1027,6 +1033,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Hamburger Tageblatt, 28 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) · DE  
    S. 6: rektor uniwersytetu w Hamburgu odwiedza studentów na polach. Wymienione Dębnica, Mosiny, Słupia i Myśligoszcz. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
+
+121. [Głos Koszaliński, 5 VIII 1971, nr 217 (5973)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71093) · PL  
+   S. 3: przegląd wakacyjnych remontów szkół, wśród nich Słupia. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) · PL  
+   S. 9: gminne zawody straży ochotniczych w Debrznie, wyniki czterech drużyn. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960) · PL  
+   S. 5: wiejskie dożynki w Słupi, wypowiedź sołtysa. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
