@@ -98,7 +98,9 @@ Na początku XIX wieku uczył tu Martin Müller, uczeń gimnazjum w Królewcu. 
 
 Już wtedy drogi schodziły się tu z wielu stron. [22](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-### Trzej pogorzelcy
+### Pogorzelcy
+
+W 1828 roku wydrukowano listę wypłat po pożarach. Jest na niej Johann Klebs ze Słupi. Stracił dom i stodołę, dostał 70 talarów. George Otto, najpewniej z rodziny sołtysów, dostał 17 talarów za uszkodzone płoty. [131](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85)
 
 W wykazie z 1840 roku są trzej pogorzelcy ze wsi. Andreas Otto stracił stodołę i dwie stajnie, Franz Berlin i Johann Dittmann po stodole. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249) Czy był to jeden pożar, nie wiemy.
 
@@ -439,6 +441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1760** — Sołtysami są Michael Otto i Balthasar Wagner. [21](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=174)
 
 **1823** — Szkoła zamawia krzyżacką kronikę. [24](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
+
+**1828** — Johann Klebs dostaje pieniądze za spalony dom i stodołę. [131](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85)
 
 **1848** — Podział wspólnych gruntów. [31](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=410)
 
@@ -1067,6 +1071,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82575) · PL  
    S. 6: relacja z dożynek gminy Debrzno i konkursu wieńców. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Amtsblatt der Regierung zu Marienwerder, 1828](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85) · DE  
+   S. 47: wypłaty dla pogorzelców, Steinborn: Johann Klebs i George Otto. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
