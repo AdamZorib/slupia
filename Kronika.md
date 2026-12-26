@@ -50,7 +50,7 @@ W 1471 roku do starosty przyszedł sołtys Hinrich Langkawe z zaprzysiężony
 
 Nowy przywilej dla sołtysa, wydanie drukowane. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Sołtys dostał cztery łany, część kar sądowych i prawo do ryb ze stawu w [Chrząstowie](https://adamzorib.github.io/chrzastowo/). Tylko małą siecią i tylko „na swój stół”. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1474 roku Słupi i pięciu innym wsiom kazano mleć zboże u Hansa Schofusa, młynarza w Blumfelde. To najpewniej dzisiejsze Niwy. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Siedemnaście lat później Słupia musiała już mleć w Chrząstowie. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1635 roku zamek ugodził się z młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom ze Słupi za pół zwykłej miarki, a każdy gospodarz dawał za to trzy korce żyta na rok. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Sołtys dostał cztery łany, część kar sądowych i prawo do ryb ze stawu w Chrząstowie. Tylko małą siecią i tylko „na swój stół”. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1474 roku Słupi i pięciu innym wsiom kazano mleć zboże u Hansa Schofusa, młynarza w Blumfelde. To najpewniej dzisiejsze Niwy. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Siedemnaście lat później Słupia musiała już mleć w Chrząstowie. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1635 roku zamek ugodził się z młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom ze Słupi za pół zwykłej miarki, a każdy gospodarz dawał za to trzy korce żyta na rok. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 W 1570 roku wieś miała kościół, dwie karczmy i jednego rzemieślnika. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
 
@@ -118,6 +118,8 @@ List gończy w berlińskiej gazecie policyjnej. [32](https://www.digitale-samml
 
 List gończy podał, że ma jasne włosy, niebieskie oczy, czerwoną wzorzystą sukienkę i taką samą chustkę. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461) Potem go odwołano, bo uciekinierkę złapano. [33](https://www.digitale-sammlungen.de/de/view/bsb10795766?page=1434) Kto zginął i czy wyrok wykonano, nie wiemy.
 
+W czerwcu 1863 roku urzędowy dziennik wydrukował listę skazanych. Jest na niej Ferdinand Brümer ze Steinbornu, właściciel chaty. Sąd przysięgłych w Chojnicach dał mu dziesięć lat ciężkiego więzienia za rozbój na drodze i ciężką kradzież. Za kradzież karano go już wcześniej. [97](https://archive.org/details/pbc.gda.pl.Nr_25_74774/page/n4) Powiatu na liście nie ma. W całej prowincji była jednak tylko jedna wieś o nazwie Steinborn. [98](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=606) Chodzi więc najpewniej o Słupię.
+
 ### Pół na pół
 
 W grudniu 1871 roku było tu 502 mieszkańców: 251 mężczyzn i 251 kobiet, 262 ewangelików i 240 katolików. Spośród starszych niż dziesięć lat 326 umiało czytać i pisać, a 43 nie. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -156,6 +158,18 @@ Wiadomość z Debrzna w gazecie z Grudziądza, 13 lipca 1893 roku. [79](http
 
 8 listopada sąd w Chojnicach skazał Johanna Roßa na sześć lat ciężkiego więzienia. Jego brat Ernst i August Wiese dostali po dwa lata. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4) Co stało się z rodziną Schmidta, nie wiemy.
 
+### Fałszywa przysięga
+
+9 listopada 1893 roku przed sądem przysięgłych w Chojnicach stanęli parobek ze Słupi i uczeń kowala z Debrzna. Oskarżono ich o krzywoprzysięstwo, czyli kłamstwo pod przysięgą. Rozprawa była zamknięta dla publiczności. Parobek dostał dwa lata ciężkiego więzienia. Ucznia uniewinniono. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_267_246344/page/n1) O co chodziło w tej sprawie, gazeta nie napisała. Powiatu też nie podała, ale Steinborn był w całej prowincji tylko jeden. [98](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=606)
+
+### Sześć koni i dwieście owiec
+
+Wieczorem 11 grudnia 1893 roku zapaliła się stajnia gospodarza Emila Fedtkego. Szybko zostały z niej popioły. Spaliło się sześć koni, ponad dwieście owiec, dużo paszy, cała uprząż i narzędzia rolnicze. Ubezpieczenie było bardzo niskie. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_293_246388/page/n4) Skąd wziął się ogień, gazeta nie napisała. Nie wiemy też, czy Emil to ten Fedtke, który pięć lat później był naczelnikiem gminy.
+
+![„6 Pferde, über 200 Schafe”](assets/u_fedtke1893.webp)
+
+Po polsku: sześć koni, ponad dwieście owiec. Steinborn to dawna nazwa Słupi. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_293_246388/page/n4)
+
 ### Złodziejskie gniazdo
 
 Zimą 1894 roku we wsi ginęły rzeczy. Tuż przed sylwestrem żandarm Maaser z Debrzna znalazł kryjówkę. Były w niej jęczmień, owies, kury i torf. Jeden człowiek trafił do więzienia w Debrznie. Drugi, mieszkaniec wsi, został na wolności. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
@@ -163,6 +177,10 @@ Zimą 1894 roku we wsi ginęły rzeczy. Tuż przed sylwestrem żandarm Maaser z
 ![„Złodziejskie gniazdo”](assets/zlodzieje1894.webp)
 
 Notatka z gazety w Grudziądzu. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
+
+### Mokre łąki
+
+Wiosną 1896 roku minister rolnictwa dał tysiąc marek na przygotowanie osuszenia łąk. Leżały nad strumieniem, który nazywano Christfelder Mühlenfließ, w Słupi, Mosinach, Chrząstowie i Jaromierzu. Projekt miał zrobić inspektor Fahl z Gdańska. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_116_257679/page/n4) W styczniu 1901 roku zatwierdzono statut spółki, która miała te łąki osuszyć. Należały do niej także grunty ze Słupi. Siedzibę miała w [Mosinach](https://adamzorib.github.io/mosiny/#mlynlaki). [103](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) Z powodu tych łąk miał zniknąć młyn w Chrząstowie. Pisze o tym [kronika Chrząstowa](https://adamzorib.github.io/chrzastowo/#lakimlyn).
 
 ### Gospodarz był na weselu
 
@@ -198,7 +216,7 @@ W 1898 roku robotnik Gabriel przewoził świnie i zakaził sobie rękę. Nie 
 
 ### Kolejka na papierze
 
-Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/) i Steinborn aż do Jastrowia. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez [Dębnicę](https://adamzorib.github.io/debnica/), Mosiny i Steinborn aż do Jastrowia. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ![Gwiazda](assets/mapa1938.webp)
 
@@ -211,6 +229,14 @@ W lipcu 1900 roku gazeta z Torunia podała, że piorun zapalił stodołę sto
 ![„181 Schafe”](assets/owce1900.webp)
 
 Notatka w gazecie z Torunia, 8 lipca 1900 roku. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
+
+### Szewcy i krawcy do cechu
+
+Na 1 sierpnia 1900 roku wyznaczono początek dwóch przymusowych cechów w Debrznie. Cech to związek rzemieślników jednego zawodu. Jeden miał być dla szewców, drugi dla krawców. Oba miały objąć też Słupię. Kto szył tu buty albo ubrania na zarobek, musiał od tego dnia należeć do cechu. Wcześniej odbyło się głosowanie i większość rzemieślników chciała przymusu. [102](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=162) Ilu szewców i krawców było wtedy we wsi, nie wiemy.
+
+![„Schneider-Zwangsinnung Pr. Friedland”](assets/u_cechy1900.webp)
+
+Po polsku: przymusowy cech krawców w Debrznie. Miał objąć także Strzeczonę i Słupię. [102](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=162)
 
 ### Lekcja przy armatach
 
@@ -338,6 +364,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 XI 1857** — Karoline Schröder ucieka z więzienia. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
+**VI 1863** — Ferdinand Brümer na liście skazanych. Najpewniej z tej wsi. [97](https://archive.org/details/pbc.gda.pl.Nr_25_74774/page/n4)
+
 **8 VIII 1870** — Ewangelicy zostają wpisani do parafii w Myśligoszczy. [35](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
 **1 XII 1871** — Spis: tyle samo mężczyzn i kobiet, po 251. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -348,9 +376,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 VII 1893** — Robotnik Johann Schmidt ginie od noża w Debrznie. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4)
 
+**9 XI 1893** — Parobek ze Słupi skazany za fałszywą przysięgę. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_267_246344/page/n1)
+
+**11 XII 1893** — W stajni Emila Fedtkego ginie sześć koni i ponad dwieście owiec. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_293_246388/page/n4)
+
 **29 XII 1894** — Żandarm odkrywa złodziejską kryjówkę. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
 
 **1895** — Zander i bydło bez nazwisk. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
+
+**V 1896** — Tysiąc marek na przygotowanie osuszenia łąk. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_116_257679/page/n4)
 
 **27 VII 1896** — Ogień niszczy zagrodę, gdy gospodarz jest na weselu syna. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1)
 
@@ -363,6 +397,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 XI 1898** — Fedtke głosuje trzy razy. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 **VII 1900** — W stodole zapalonej od pioruna ginie 181 owiec. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
+
+**1 VIII 1900** — Szewcy i krawcy mają należeć do cechów w Debrznie. [102](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=162)
 
 **17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
@@ -843,6 +879,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 114 wpisów z miejscem Steinborn, Kreis Schlochau, 94 różne nazwiska z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Steinbronn. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+97. [Amtsblatt der Königlichen Regierung zu Marienwerder, Oeffentlicher Anzeiger, nr 25, 24 VI 1863](https://archive.org/details/pbc.gda.pl.Nr_25_74774/page/n4) · DE  
+   S. 323, nr 23: wyrok sądu przysięgłych w Chojnicach. Powiatu przy nazwie Steinborn nie podano — Odczyt ze skanu · XII 2026
+
+98. [Die Gemeinden und Gutsbezirke der Provinz Preussen, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=606) · DE  
+   S. 590, skorowidz do spisu z 1871 roku: nazwa Steinborn tylko raz, pod numerem 88 w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 267, 12 XI 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_267_246344/page/n1) · DE  
+   Wiadomość z Chojnic z 10 listopada: proces o krzywoprzysięstwo, oskarżeni to parobek ze Steinbornu i uczeń kowala z Debrzna — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 293, 14 XII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_293_246388/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 12 grudnia: pożar u Emila Fedtkego — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 116, 19 V 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_116_257679/page/n4) · DE  
+   Wiadomość z Człuchowa z 15 maja: pieniądze na przygotowanie osuszenia łąk — Odczyt ze skanu · XII 2026
+
+102. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=162) · DE  
+   Ogłoszenia nr 11 i 12 z 2 i 3 kwietnia 1900 roku: przymusowe cechy szewców i krawców z siedzibą w Debrznie — Odczyt ze skanu · XII 2026
+
+103. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) · DE  
+   S. 40 i dalsze: statut spółki „zur Entwässerung der Wiesen am Christfelder Mühlenfließ zu Mossin im Kreise Schlochau” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
