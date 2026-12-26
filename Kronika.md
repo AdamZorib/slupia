@@ -124,7 +124,7 @@ W czerwcu 1863 roku urzędowy dziennik wydrukował listę skazanych. Jest na n
 
 W grudniu 1871 roku było tu 502 mieszkańców: 251 mężczyzn i 251 kobiet, 262 ewangelików i 240 katolików. Spośród starszych niż dziesięć lat 326 umiało czytać i pisać, a 43 nie. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
-Katolicy mieli kościół na miejscu. Ewangelicy od dawna chodzili do [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). W 1870 roku wpisano ich do tamtej parafii na stałe. [35](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+Katolicy mieli kościół na miejscu. Ewangelicy od dawna chodzili do Myśligoszczy. W 1870 roku wpisano ich do tamtej parafii na stałe. [35](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
 ## 1871–1918 · Trzeci raz przy stole
 
@@ -296,7 +296,7 @@ W 1921 roku matka wyszła za nauczyciela, który uczył w Zehdenick na półn
 
 ### Dziewięćdziesiąt sześć rodzin
 
-We wrześniu 1947 roku mieszkało tu 75 rodzin polskich i 21 ukraińskich. Te drugie przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W kościele w Słupi odprawia dziś także parafia greckokatolicka. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
+We wrześniu 1947 roku mieszkało tu 75 rodzin polskich i 21 ukraińskich. Te drugie przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W kościele w Słupi odprawia dziś także parafia greckokatolicka. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie)) Nabożeństwa w tym obrządku zaczęły się w Słupi w 1996 roku. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 ### Błoto po osie
 
@@ -310,6 +310,16 @@ W 1968 roku budowlani z Chojnic postawili w [PGR](https://adamzorib.github.io
 
 W 1973 roku kobieta, która pracowała w tym PGR od dwudziestu lat, opowiadała, co się zmieniło: nowe domy, wodociągi, łazienki. „Wszyscy kupują lodówki, pralki, telewizory”. Dodała, że trzeba jeszcze uczulić ludzi na „brzydotę zaniedbanych obejść, bałagan i nieporządek”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
 
+### Nowy pawilon
+
+W sierpniu 1972 roku gazeta podała, że szkoły w Słupi i w Myśligoszczy mają nowe pawilony. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976) W marcu 2003 roku dzieci ze Słupi wożono już do szkoły w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Kiedy zamknięto szkołę w Słupi, nie wiemy.
+
+### Kwadrans z wertepem
+
+W styczniu 2006 roku, po wschodnich świętach Bożego Narodzenia, młodzi grekokatolicy z Człuchowa i [Barkowa](https://adamzorib.github.io/barkowo/) chodzili z wertepem, czyli po kolędzie. Śpiewali i grali scenki o narodzeniu Chrystusa. Dodali do nich coś jeszcze: przesiedlenie na Ziemie Odzyskane. Odwiedzili w sumie około 120 domów, u siebie i w Słupi. Ile ich było w samej Słupi, gazeta nie podała. W każdym domu byli około piętnastu minut. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
+
+W 2010 roku msza w obrządku wschodnim była w Słupi w niedziele o 12.30. Obie wspólnoty korzystały z jednego kościoła. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+
 ### Koło Gospodyń
 
 W 2006 roku Koło Gospodyń Wiejskich skończyło czterdzieści lat. Przez 39 z nich prowadziła je Lucyna Krampikowska. Kiedyś było w nim pięćdziesiąt kobiet. Urządzały zabawy i wycieczki, sprowadzały dla wsi kaczki, kury i indyki. Miały też zespół Słupianki. „Mamy strój, a nie ma chętnych, aby pośpiewać”, martwiła się przewodnicząca. Chętnie oddałaby już urząd. Bała się tylko, że wtedy koło się rozpadnie. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
@@ -320,6 +330,8 @@ Koło się nie rozpadło. Jego wyrób, „Stulinki Słupianki”, dostał w gru
 
 W 1984 roku Słupia zmierzyła się ze Strzeczoną w turnieju wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W 2005 roku przyjechali goście z Myśligoszczy i Boboszewa. Panowie obierali ziemniaki plastikowymi nożami, a panie wbijały gwoździe. Młodzi strażacy polewali publiczność wodą. W przeciąganiu liny drużyna Słupi była nie do pokonania. Potem, już poza konkursem, grano w siatkówkę. Wygrała Myśligoszcz. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
+W lipcu 2007 roku gazeta podała, że strażacy ochotnicy ze Słupi zajęli drugie miejsce w zawodach gminy. Wygrało Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
+
 ### Boisko
 
 Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2009 roku wyszli na nie „niemal wszyscy mieszkańcy”. Wyrywali krzaki i kosili trawę. Po kilku dniach sołtys Zbigniew Żugaj zwałował płytę własnym ciągnikiem. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
@@ -328,7 +340,7 @@ Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2
 
 ### Dziś
 
-W 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
+Do listopada 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Dzwonu jednak nie używano. W lutym 2009 roku proboszcz mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Osiem lat wcześniej kandydat na burmistrza mówił, że zbiornik przeciwpożarowy w Słupi „pełni rolę szamba”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
 
 ## Kalendarium
 
@@ -420,13 +432,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII–XII 1968** — Obora na 180 krów w pół roku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
+**VIII 1972** — Gazeta o nowym pawilonie szkoły. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976)
+
 **IV 1973** — Pracownica opowiada o PGR. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
+
+**1996** — Pierwsze nabożeństwa greckokatolickie w Słupi. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 **VII 2005** — Turniej wsi: ziemniaki obierane plastikowym nożem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
+**I 2006** — Młodzi grekokatolicy chodzą z wertepem. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
+
 **VII 2006** — Czterdzieści lat Koła Gospodyń. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
 
+**VII 2007** — Strażacy ze Słupi drudzy w gminie. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
+
 **17 XII 2007** — „Stulinki Słupianki” zostają lokalną marką. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
+
+**II 2009** — Proboszcz boi się używać dzwonu. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343)
 
 **11 VII 2009** — Pierwsze od lat mecze na boisku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
@@ -900,6 +922,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) · DE  
    S. 40 i dalsze: statut spółki „zur Entwässerung der Wiesen am Christfelder Mühlenfließ zu Mossin im Kreise Schlochau” — Odczyt ze skanu · XII 2026
+
+104. [Głos Koszaliński, 24 VIII 1972, nr 237 (6358)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976) · PL  
+   S. 3: nowe pawilony szkolne w Myśligoszczy i Słupi. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 III 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) · PL  
+   S. 9: do szkoły w Myśligoszczy dowożone są dzieci ze Słupi. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 XI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) · PL  
+   S. 6: kandydat na burmistrza Debrzna o zbiorniku przeciwpożarowym w Słupi. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 I 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566) · PL  
+   S. 5: młodzież greckokatolicka chodzi z wertepem, także w Słupi. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253) · PL  
+   S. 9: gminne zawody pożarnicze, Słupia druga za Debrznem. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) · PL  
+   S. 7: stan kościoła w Słupi, rozmowa z proboszczem. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Narodowy Instytut Dziedzictwa, rejestr zabytków nieruchomych, województwo pomorskie, stan na 13 VIII 2026](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) · PL  
+   Słupia: kościół filialny pw. św. Michała Archanioła, szachulcowy, 1736, wpis z 5 IV 1960. — Sprawdzono ze źródłem · XII 2026
+
+111. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+   S. 8–9: parafie greckokatolickie w powiecie, w Słupi od 1996 roku. Stronę 9 obejrzano na skanie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
