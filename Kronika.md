@@ -56,7 +56,7 @@ W 1570 roku wieś miała kościół, dwie karczmy i jednego rzemieślnika. [1
 
 ### Kościół tam i z powrotem
 
-W XVI wieku starosta Latalski oddał kościół swojemu ewangelickiemu kaznodziei z [Człuchowa](https://adamzorib.github.io/czluchow/). Razem z nim jeszcze pięć innych. [15](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W 1609 roku skończyły się w Człuchowie ewangelickie nabożeństwa. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) W 1617 roku dekret włączył kościół w Słupi do katolickiej parafii w Debrznie. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Dzisiejszy, szachulcowy, jest z 1736 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
+W XVI wieku starosta Latalski oddał kościół swojemu ewangelickiemu kaznodziei z Człuchowa. Razem z nim jeszcze pięć innych. [15](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W 1609 roku skończyły się w Człuchowie ewangelickie nabożeństwa. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) W 1617 roku dekret włączył kościół w Słupi do katolickiej parafii w Debrznie. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Dzisiejszy, szachulcowy, jest z 1736 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
 
 W 1695 roku proboszcz dojeżdżał co drugą niedzielę. Kasy kościoła pilnował sołtys. Kościelny ogród dzierżawił karczmarz Wawrzyniec Bricke, za jeden złoty. Kto uprawiał ziemię proboszcza, płacił od łanu dziesięć złotych, dwie kury i gęś. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491)
 
@@ -142,6 +142,10 @@ Opisała to gazeta katolicka, więc znamy tylko głos jednej strony. Winiła wsp
 
 W 1885 roku zbierano po domach pieniądze na nowy szpital w Chojnicach. Tutaj zebrano 46 marek i 95 fenigów. Niemiecka gazeta napisała przy tej kwocie „Steinborn”. [39](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) Polska, trzy dni później: „Szemborno”. [40](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15)
 
+### Piorun w wieży
+
+17 lipca 1886 roku nad powiatem szła burza. Trwała od trzeciej do prawie szóstej po południu, z ulewą i gradem. Piorun uderzył w wieżę katolickiego kościoła w Słupi. Potłukł to i owo, ale nic się nie zapaliło. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5) W [Barkowie](https://adamzorib.github.io/barkowo/), Jaromierzu i [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) pioruny trafiły w domy. Część z nich spłonęła. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5)
+
 ### Emil Zander
 
 Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [41](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W 1895 roku zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
@@ -216,7 +220,7 @@ W 1898 roku robotnik Gabriel przewoził świnie i zakaził sobie rękę. Nie 
 
 ### Kolejka na papierze
 
-Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez [Dębnicę](https://adamzorib.github.io/debnica/), Mosiny i Steinborn aż do Jastrowia. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez Dębnicę, Mosiny i Steinborn aż do Jastrowia. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ![Gwiazda](assets/mapa1938.webp)
 
@@ -248,6 +252,22 @@ August Otto, najpewniej ze Słupi, zdał maturę w Chojnicach w 1874 roku i 
 
 Do szkoły w Debrznie było bliżej. Skończyli ją synowie tutejszych właścicieli: Albert Otto w 1880 roku, Julius Wordelmann w 1882, Arthur Kleps w 1901 i Erwin Kleps w 1910. Arthur chciał pracować w sądzie, a Erwin na kolei. [83](https://archive.org/details/kpbc.umk.pl.1754_Preusich_Friedland_VI__programm_der_1880_001_237053/page/n21) [84](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) [87](https://archive.org/details/kpbc.umk.pl.1774_Preusich_Friedland_Konigliches_Progymnasium_zu_1901_001_243525/page/n11) [89](https://archive.org/details/kpbc.umk.pl.1782_Preusich_Friedland_Konigliches_Progymnasium_zu_1910_001_243533/page/n9) Wordelmann podarował potem szkole pięć książek. [85](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
 
+### Kartka od naczelnika
+
+W niedzielę 17 maja 1903 roku w lokalu Krämera w Słupi przemawiał Böckler z Berlina. Zbliżały się wybory do parlamentu. Böckler występował w imieniu antysemitów, czyli ludzi, którzy z wrogości do Żydów zrobili program polityczny. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2)
+
+Zebranie miało zacząć się o piątej. Brakowało jednak zaświadczenia od naczelnika okręgu Hilgendorffa z Myśligoszczy i karczmarz się niepokoił. Zebranie otwarto więc i zaraz przerwano. Żandarm pojechał do Myśligoszczy i wrócił z kartką: wolno, ale o wpół do siódmej. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) Wiemy o tym tylko z gazety antysemitów. Napisała też o „żywych oklaskach”. Ilu ludzi przyszło, nie podała. To najpewniej ten sam Otto Böckler, którego w lipcu 1903 roku sąd ukarał grzywną za zniesławienie świadków. Pisze o tym [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900).
+
+### Osiemset mórg
+
+W czerwcu 1904 roku Emil Zander, najpewniej ten sam, który był naczelnikiem gminy, wystawił na sprzedaż osiemset mórg, czyli około dwustu hektarów. Majątek miał być podzielony na większe i mniejsze działki. Pośrednik, Philipp Isaacsohn z Berlina, zachwalał dobrą rolę, świetne łąki i pański dom. Dodał: „szkoła i kościół na miejscu”. We wtorek 14 czerwca od dziewiątej rano miał czekać na kupców w gospodzie Krämera. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5ZAL2YUYPHBDLLYKH4LSHCODSYB3LCN?issuepage=12)
+
+![„Recht günstige Parzellierung!”](assets/u_parcele1904.webp)
+
+Po polsku: bardzo korzystna parcelacja. Ogłoszenie o podziale majątku Emila Zandera, czerwiec 1904 roku. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5ZAL2YUYPHBDLLYKH4LSHCODSYB3LCN?issuepage=12)
+
+Ilu przyszło, nie wiemy. Sześć lat później Zander miał około 540 mórg. W kwietniu 1910 roku gazeta podała, że sprzedał je za 200 tysięcy marek rentierowi Hoppemu z powiatu wyrzyskiego. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5V3UG4ECKVPGRDZYUKMMLURJTNTAJ53?issuepage=23) Reszta najpewniej poszła wcześniej w kawałkach.
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 114 wpisów z miejscem Steinborn w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Steinbronn. To 94 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
@@ -262,6 +282,16 @@ Franz Arndt z 21. rezerwowego pułku piechoty był w czerwcu 1915 roku na li�
 
 W 1919 roku projekt granicy biegł na zachód od Steinbornu. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Wieś byłaby wtedy w Polsce. Ostatecznie została w Niemczech.
 
+### Dziesięć gęsi
+
+Granica z Polską biegła teraz blisko. W listopadzie 1920 roku wydrukowano zarządzenie, które miało chronić zwierzęta przed chorobami. Drób z Polski wolno było wwozić tylko przez wyznaczone przejścia i w wyznaczonych godzinach, pod okiem weterynarza. Ulgę mieli mieszkańcy strefy przy granicy. Na własny użytek mogli bez tych formalności przywieźć do dziesięciu gęsi albo dziesięciu indyków, albo dwudziestu sztuk innego drobiu. Na żądanie pokazywali zaświadczenie z gminy, nie starsze niż osiem dni, że mieszkają w strefie i nie handlują drobiem. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
+
+Strefa zaczynała się na drodze ze [Starzna](https://adamzorib.github.io/starzno/) przez Człuchów i Słupię do Debrzna. Wsie przy tej drodze też do niej należały. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2) W 1930 roku zachodnim skrajem drogi z Człuchowa do Słupi biegła także linia strefy celnej. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
+
+### U baronowej albo hrabiny
+
+24 listopada 1920 roku gazeta z Berlina wydrukowała ogłoszenie ze Słupi. „Prosta, lepsza dziewczyna szuka posady u baronowej albo hrabiny”. Chciała pomagać w domu albo zajmować się dziećmi. Podpisała się nazwiskiem Krause. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ERC4JO422R6AT6W26Q6H2J7I5UNOK72H?issuepage=4) Czy ktoś odpisał, nie wiemy.
+
 ### Dwóch nauczycieli
 
 W 1927 roku wspólna szkoła miała 65 uczniów i dwóch nauczycieli. Jeden był ewangelikiem, drugi katolikiem. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
@@ -269,6 +299,10 @@ W 1927 roku wspólna szkoła miała 65 uczniów i dwóch nauczycieli. Jeden b
 ![„Steinborn, wspólna”](assets/szkola1927.webp)
 
 Szkoła w spisie szkół. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+### Firma karczmarza
+
+19 sierpnia 1929 roku sąd w Debrznie zapisał, że firma karczmarza Emila Abrahama ze Słupi wygasła. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CBQ5GXF7SFQDK2QQRWEUKQCDA7THNW5S?issuepage=11) Powodu nie podał.
 
 ### Weteran
 
@@ -287,6 +321,10 @@ W 1921 roku matka wyszła za nauczyciela, który uczył w Zehdenick na półn
 14 października umarła jej matka, a ojczym był w wojsku. Maria zajęła się domem i rodzeństwem. „Z tego powodu nie pracowałam dotąd jako lekarka”, napisała. [82](https://archive.org/details/IA41550812_0134/page/n66)
 
 20 listopada 1940 roku została w Berlinie doktorem medycyny. Na pierwszej stronie pracy podpisała się „Maria Riemer ze Steinbornu (Prusy Zachodnie)”. Poświęciła ją „pamięci moich dobrych rodziców”. [82](https://archive.org/details/IA41550812_0134/page/n66) Co robiła później, nie wiemy.
+
+### Studenci na polu
+
+W lipcu 1939 roku studenci z Hamburga pomagali przy żniwach w powiecie. Odwiedził ich rektor uniwersytetu. Był też na polach w Słupi. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) Więcej o tym jest [w kronice Dębnicy](https://adamzorib.github.io/debnica/#studenci1939).
 
 ### Luty 1945
 
@@ -316,7 +354,7 @@ W sierpniu 1972 roku gazeta podała, że szkoły w Słupi i w Myśligoszczy
 
 ### Kwadrans z wertepem
 
-W styczniu 2006 roku, po wschodnich świętach Bożego Narodzenia, młodzi grekokatolicy z Człuchowa i [Barkowa](https://adamzorib.github.io/barkowo/) chodzili z wertepem, czyli po kolędzie. Śpiewali i grali scenki o narodzeniu Chrystusa. Dodali do nich coś jeszcze: przesiedlenie na Ziemie Odzyskane. Odwiedzili w sumie około 120 domów, u siebie i w Słupi. Ile ich było w samej Słupi, gazeta nie podała. W każdym domu byli około piętnastu minut. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
+W styczniu 2006 roku, po wschodnich świętach Bożego Narodzenia, młodzi grekokatolicy z Człuchowa i Barkowa chodzili z wertepem, czyli po kolędzie. Śpiewali i grali scenki o narodzeniu Chrystusa. Dodali do nich coś jeszcze: przesiedlenie na Ziemie Odzyskane. Odwiedzili w sumie około 120 domów, u siebie i w Słupi. Ile ich było w samej Słupi, gazeta nie podała. W każdym domu byli około piętnastu minut. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
 
 W 2010 roku msza w obrządku wschodnim była w Słupi w niedziele o 12.30. Obie wspólnoty korzystały z jednego kościoła. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
@@ -386,6 +424,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1885** — Składka: raz „Steinborn”, raz „Szemborno”. [39](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr244_122602) [40](https://polona.pl/preview/d4b7a412-efd2-400e-91cc-ee6f43694e15)
 
+**17 VII 1886** — Piorun uderza w wieżę kościoła, ale jej nie zapala. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5)
+
 **9 VII 1893** — Robotnik Johann Schmidt ginie od noża w Debrznie. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4)
 
 **9 XI 1893** — Parobek ze Słupi skazany za fałszywą przysięgę. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_267_246344/page/n1)
@@ -414,15 +454,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
+**17 V 1903** — Przemowa antysemity z Berlina i spór o zaświadczenie. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2)
+
+**VI 1904** — Zander wystawia na sprzedaż osiemset mórg w działkach. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5ZAL2YUYPHBDLLYKH4LSHCODSYB3LCN?issuepage=12)
+
+**IV 1910** — Gazeta: Zander sprzedał Hoppemu około 540 mórg. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5V3UG4ECKVPGRDZYUKMMLURJTNTAJ53?issuepage=23)
+
 **4 XII 1914** — Rodzi się Maria Riemer, późniejsza lekarka. [82](https://archive.org/details/IA41550812_0134/page/n66)
 
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
 
 **1919** — Projekt granicy na zachód od wsi. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212)
 
+**XI 1920** — Do dziesięciu gęsi na własny użytek wolno przywieźć przez granicę bez weterynarza. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
+
+**24 XI 1920** — Dziewczyna ze Słupi szuka posady u baronowej albo hrabiny. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ERC4JO422R6AT6W26Q6H2J7I5UNOK72H?issuepage=4)
+
 **1 V 1927** — 65 uczniów i dwóch nauczycieli. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
+**19 VIII 1929** — Wygasa firma karczmarza Emila Abrahama. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CBQ5GXF7SFQDK2QQRWEUKQCDA7THNW5S?issuepage=11)
+
 **26 III 1930** — Umiera weteran Kasimir Warmbier. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
+
+**VII 1939** — Rektor z Hamburga odwiedza studentów na żniwach. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6)
 
 **24 II 1945** — Wieś zajmuje radziecka 19. armia. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -946,6 +1000,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
    S. 8–9: parafie greckokatolickie w powiecie, w Słupi od 1996 roku. Stronę 9 obejrzano na skanie. — Odczyt ze skanu · XII 2026
+
+112. [Königsberger Hartungsche Zeitung, 21 VII 1886](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5) · DE  
+   S. 5, wiadomość z Człuchowa z 19 VII: piorun w wieży katolickiego kościoła w Słupi. Za gazetą „Der Gesellige” z Grudziądza. — Odczyt ze skanu · XII 2026
+
+113. [Staatsbürger-Zeitung, 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) · DE  
+   S. 2: przemowa Böcklera w Słupi 17 V i spór o zaświadczenie. Gazeta antysemicka, pisze o swoim mówcy. — Odczyt ze skanu · XII 2026
+
+114. [Deutsche Tageszeitung, 8 VI 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5ZAL2YUYPHBDLLYKH4LSHCODSYB3LCN?issuepage=12) · DE  
+   S. 12, ogłoszenie: osiemset mórg Emila Zandera na sprzedaż w działkach. — Odczyt ze skanu · XII 2026
+
+115. [Berliner Tageblatt, 21 IV 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O5V3UG4ECKVPGRDZYUKMMLURJTNTAJ53?issuepage=23) · DE  
+   S. 23, dział „Güterverkäufe”: Zander sprzedał około 540 mórg rentierowi Hoppemu za 200 000 marek. — Odczyt ze skanu · XII 2026
+
+116. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2) · DE  
+   S. 2: zarządzenie przeciw chorobom zwierząt, przywóz drobiu przez granicę i opis strefy. — Odczyt ze skanu · XII 2026
+
+117. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   S. 1: opis linii, od której zaczynała się strefa celna przy granicy z Polską. — Odczyt ze skanu · XII 2026
+
+118. [Deutsche Tageszeitung, 24 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ERC4JO422R6AT6W26Q6H2J7I5UNOK72H?issuepage=4) · DE  
+   S. 4, ogłoszenie dziewczyny o nazwisku Krause ze Słupi, poczta Debrzno. — Odczyt ze skanu · XII 2026
+
+119. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 IX 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CBQ5GXF7SFQDK2QQRWEUKQCDA7THNW5S?issuepage=11) · DE  
+   S. 11, rejestr handlowy sądu w Debrznie, wpis z 19 VIII 1929. — Odczyt ze skanu · XII 2026
+
+120. [Hamburger Tageblatt, 28 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) · DE  
+   S. 6: rektor uniwersytetu w Hamburgu odwiedza studentów na polach. Wymienione Dębnica, Mosiny, Słupia i Myśligoszcz. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
