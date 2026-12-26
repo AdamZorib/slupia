@@ -356,6 +356,10 @@ W październiku 1971 roku gazeta podała wyniki wojewódzkiego konkursu o obr
 
 Latem 1971 roku szkoła w Słupi była w remoncie. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71093) W sierpniu 1972 roku gazeta podała, że szkoły w Słupi i w Myśligoszczy mają nowe pawilony. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976) W marcu 2003 roku dzieci ze Słupi wożono już do szkoły w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Kiedy zamknięto szkołę w Słupi, nie wiemy.
 
+### Popisy na pasie startowym
+
+W sierpniu 2003 roku gazeta opisała zlot motocykli w [Debrznie](https://adamzorib.github.io/debrzno/). Przyjechało ponad dwieście maszyn i czterystu ludzi. Popisy odbywały się zwykle na boisku w mieście. Tym razem dzierżawca boiska odmówił. Kto chciał je zobaczyć, musiał przyjechać na pas startowy koło Słupi. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74578)
+
 ### Dożynki w październiku
 
 W 2005 roku wiejskie dożynki odbyły się w Słupi bardzo późno, najpewniej 1 października. Sołtys tłumaczył, że wcześniej nie było wolnych terminów. Bano się już złej pogody, więc bawiono się w świetlicy, a nie na dworze. Był wieniec i chleb z nowego ziarna. Wystąpiły dzieci i zespoły Słupianki i Gronowianki. Tańce, jak mówił sołtys, skończyły się późno w nocy. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
@@ -386,7 +390,7 @@ Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2
 
 ### Dziś
 
-Do listopada 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Dzwonu jednak nie używano. W lutym 2009 roku proboszcz mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W grudniu 2009 roku radni wpisali do planu gminy miejsca na wiatraki, między innymi koło Słupi. Więcej pisze o nich [kronika Cierzni](https://adamzorib.github.io/cierznie/#atom). [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Osiem lat wcześniej kandydat na burmistrza mówił, że zbiornik przeciwpożarowy w Słupi „pełni rolę szamba”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
+Do listopada 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Dzwonu jednak nie używano. W lutym 2009 roku proboszcz mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Drewniane figurki, które kiedyś zdobiły kościoły w Słupi i Debrznie, pokazywało w 2003 roku muzeum w [Człuchowie](https://adamzorib.github.io/czluchow/). [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) W grudniu 2009 roku radni wpisali do planu gminy miejsca na wiatraki, między innymi koło Słupi. Więcej pisze o nich [kronika Cierzni](https://adamzorib.github.io/cierznie/#atom). [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Osiem lat wcześniej kandydat na burmistrza mówił, że zbiornik przeciwpożarowy w Słupi „pełni rolę szamba”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
 
 ## Kalendarium
 
@@ -560,7 +564,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Johann Schmidt** — robotnik, zabity w 1893 roku
 
-**Fedtke** — naczelnik gminy, zmuszony do zmiany głosu
+**Fedtke** — naczelnik gminy, w 1898 roku głosował trzy razy
 
 **Gabriel** — robotnik, zmarł w 1898 roku
 
@@ -1057,6 +1061,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Głos Koszaliński / Głos Słupski, 11 X 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272) · PL  
    S. 2: wyniki wojewódzkiego konkursu kół Związku Młodzieży Wiejskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [„Dziennik Człuchowski”, 14 VIII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74578) · PL  
+   Zlot motocykli „U Mazura” w Debrznie. Popisy odbyły się na pasie startowym koło Słupi. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [„Dziennik Bałtycki”, dodatek człuchowski, 7 III 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) · PL  
+   W muzeum w Człuchowie są drewniane figurki z kościołów w Słupi i Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
