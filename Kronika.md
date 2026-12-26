@@ -146,10 +146,6 @@ W 1885 roku zbierano po domach pieniądze na nowy szpital w Chojnicach. Tutaj
 
 17 lipca 1886 roku nad powiatem szła burza. Trwała od trzeciej do prawie szóstej po południu, z ulewą i gradem. Piorun uderzył w wieżę katolickiego kościoła w Słupi. Potłukł to i owo, ale nic się nie zapaliło. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5) W [Barkowie](https://adamzorib.github.io/barkowo/), Jaromierzu i [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) pioruny trafiły w domy. Część z nich spłonęła. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5)
 
-### Emil Zander
-
-Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [41](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W 1895 roku zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
-
 ### Niedzielne popołudnie
 
 W niedzielę 9 lipca 1893 roku robotnik Johann Schmidt ze Słupi był w [Debrznie](https://adamzorib.github.io/debrzno/). Szły z nim trzy osoby. Przed hotelem Schliewego spotkali trzech parobków, których właśnie wyproszono z gospody Krügera. Jeden z nich, Johann Roß, wymachiwał otwartym nożem i groził, że jeszcze dziś kogoś zakłuje. Rzucił się na Schmidta „bez żadnego powodu”. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4)
@@ -161,6 +157,10 @@ Odepchnięto go kilka razy i powalono kijem. Wtedy drugi parobek przewrócił S
 Wiadomość z Debrzna w gazecie z Grudziądza, 13 lipca 1893 roku. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1)
 
 8 listopada sąd w Chojnicach skazał Johanna Roßa na sześć lat ciężkiego więzienia. Jego brat Ernst i August Wiese dostali po dwa lata. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4) Co stało się z rodziną Schmidta, nie wiemy.
+
+### Emil Zander
+
+Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [41](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W 1895 roku zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
 
 ### Fałszywa przysięga
 
