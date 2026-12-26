@@ -8,7 +8,7 @@ Słupia leży w gminie Debrzno. Schodzi się tu kilka dróg i z góry wieś w
 
 ### Herburt ze Schildbergu
 
-Pierwszy ślad wsi jest z 1358 roku, w dokumencie sąsiedniej [Strzeczony](https://adamzorib.github.io/strzeczona/). Wspomniano tam człowieka o imieniu Bortchin „ze Steynborn”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 6 listopada 1374 roku wielki mistrz dał swojemu „wiernemu” panu Herburtowi sto [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) w dwóch wsiach, Schildbergu i Steinbornie. Herburt mógł też wybierać proboszcza. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Pierwszy ślad wsi jest z 1358 roku, w dokumencie sąsiedniej [Strzeczony](https://adamzorib.github.io/strzeczona/). Wspomniano tam człowieka o imieniu Bortchin „ze Steynborn”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 6 listopada 1374 roku wielki mistrz dał swojemu „wiernemu” panu Herburtowi sto [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) w dwóch wsiach, Schildbergu, dzisiejszym Podlasiu, i Steinbornie. Herburt mógł też wybierać proboszcza. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Sto łanów w tych dwóch wsiach”](assets/nadanie1374.webp)
 
@@ -50,21 +50,23 @@ W 1471 roku do starosty przyszedł sołtys Hinrich Langkawe z zaprzysiężony
 
 Nowy przywilej dla sołtysa, wydanie drukowane. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Sołtys dostał cztery łany, część kar sądowych i prawo do ryb ze stawu w Chrząstowie. Tylko małą siecią i tylko „na swój stół”. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1474 roku Słupi i pięciu innym wsiom kazano mleć zboże u Hansa Schofusa, młynarza w Blumfelde. To najpewniej dzisiejsze Niwy. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Siedemnaście lat później Słupia musiała już mleć w Chrząstowie. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1635 roku zamek ugodził się z młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom ze Słupi za pół zwykłej miarki, a każdy gospodarz dawał za to trzy korce żyta na rok. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Sołtys dostał cztery łany, część kar sądowych i prawo do ryb ze stawu w Chrząstowie. Tylko małą siecią i tylko „na swój stół”. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-W 1570 roku wieś miała kościół, dwie karczmy i jednego rzemieślnika. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
+### Gdzie wolno mleć zboże
 
-### Kościół tam i z powrotem
+W 1474 roku Słupi i pięciu innym wsiom kazano mleć zboże u Hansa Schofusa, młynarza w Blumfelde. To najpewniej dzisiejsze Niwy. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1491 roku Słupia musiała już mleć w Chrząstowie. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1635 roku zamek ugodził się z młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom ze Słupi za pół zwykłej miarki, a każdy gospodarz dawał za to trzy korce żyta na rok. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-W XVI wieku starosta Latalski oddał kościół swojemu ewangelickiemu kaznodziei z Człuchowa. Razem z nim jeszcze pięć innych. [15](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W 1609 roku skończyły się w Człuchowie ewangelickie nabożeństwa. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) W 1617 roku dekret włączył kościół w Słupi do katolickiej parafii w Debrznie. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Dzisiejszy, szachulcowy, jest z 1736 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
+### Kościół zmienia wyznanie
+
+W 1570 roku wieś miała kościół, dwie karczmy i jednego rzemieślnika. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) W XVI wieku starosta Latalski oddał ten kościół swojemu ewangelickiemu kaznodziei z Człuchowa. Razem z nim jeszcze pięć innych. [15](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W 1609 roku skończyły się w Człuchowie ewangelickie nabożeństwa. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) W 1617 roku dekret włączył kościół w Słupi do katolickiej parafii w Debrznie. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
 
 W 1695 roku proboszcz dojeżdżał co drugą niedzielę. Kasy kościoła pilnował sołtys. Kościelny ogród dzierżawił karczmarz Wawrzyniec Bricke, za jeden złoty. Kto uprawiał ziemię proboszcza, płacił od łanu dziesięć złotych, dwie kury i gęś. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491)
 
-Kościół miał kolejno trzech patronów. W 1695 roku był to święty Łukasz. Słownik z 1892 roku podaje świętego Jana Chrzciciela. Dziś patronem jest święty Michał. Dlaczego się zmieniali, nie wiemy. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491) [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
+Dzisiejszy kościół jest szachulcowy, czyli z drewnianych belek i gliny. Pochodzi z 1736 roku. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie)) Kościół w Słupi miał kolejno trzech patronów. W 1695 roku był to święty Łukasz. Słownik z 1892 roku podaje świętego Jana Chrzciciela. Dziś patronem jest święty Michał. Dlaczego się zmieniali, nie wiemy. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491) [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
 
 ### Krawcy z listami
 
-W 1664 roku królewscy urzędnicy opisali wieś po wojnie. Dawniej było osiemnastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur), teraz dziewięciu i pół, bo jeden miał połowę gospodarstwa. Sześciu innych „przedtem gburami bywało”. Teraz nie mieli koni ani wołów i pracowali tylko rękami. [17](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1664 roku królewscy urzędnicy opisali wieś po wojnie ze Szwedami. Dawniej było osiemnastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur), teraz dziewięciu i pół, bo jeden miał połowę gospodarstwa. Sześciu innych „przedtem gburami bywało”. Teraz nie mieli koni ani wołów i pracowali tylko rękami. [17](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Gburstwa insze pusto leżą”](assets/lustracja1664.webp)
 
@@ -72,7 +74,7 @@ Opis wsi po wojnie, wydanie z 1938 roku. [17](https://polona.pl/preview/818f6f
 
 Było też dwóch krawców. Szyli dla zamkowej służby i „z listami chodzili”. Karczmarze sprzedawali piwo z zamku. Kowal był „przychodzień”, czyli nietutejszy. [17](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-### Dwanaście złotych
+### Umowa z zamkiem
 
 15 lipca 1696 roku chłopi wyprosili u zamku umowę na trzy lata. Nie musieli już codziennie pracować na pańskim. Każdy płacił za to dwanaście złotych. Zwykły czynsz, kury i zboże oddawali dalej. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -90,13 +92,13 @@ W 1760 roku sołtysami byli Michael Otto i Balthasar Wagner. Puste gospodarst
 
 ### Szkoła zamawia kronikę
 
-W 1823 roku wydawca zbierał zamówienia na starą krzyżacką kronikę. Na liście jest „wiejska szkoła w Steinborn”. Podobnie zamówiło ją wiele szkół w okolicy. [24](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Na początku wieku uczył tu Martin Müller, uczeń gimnazjum w Królewcu. [23](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194) Johann Rigalski ze Steinbornu zdał w 1833 roku maturę w Chojnicach i poszedł na studia do Wrocławia. Umarł jako student. [26](https://www.digitale-sammlungen.de/de/view/bsb10013918?page=90)
+Na początku XIX wieku uczył tu Martin Müller, uczeń gimnazjum w Królewcu. [23](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194) W 1823 roku wydawca zbierał zamówienia na starą krzyżacką kronikę. Na liście jest „wiejska szkoła w Steinborn”. Podobnie zamówiło ją wiele szkół w okolicy. [24](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Johann Rigalski ze Steinbornu zdał w 1833 roku maturę w Chojnicach i poszedł na studia do Wrocławia. Umarł jako student. [26](https://www.digitale-sammlungen.de/de/view/bsb10013918?page=90)
 
 ![Wieś na skrzyżowaniu](assets/mapa1800.webp)
 
 Już wtedy drogi schodziły się tu z wielu stron. [22](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-### Stodoły
+### Trzej pogorzelcy
 
 W wykazie z 1840 roku są trzej pogorzelcy ze wsi. Andreas Otto stracił stodołę i dwie stajnie, Franz Berlin i Johann Dittmann po stodole. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249) Czy był to jeden pożar, nie wiemy.
 
@@ -104,11 +106,11 @@ W wykazie z 1840 roku są trzej pogorzelcy ze wsi. Andreas Otto stracił stod
 
 Wykaz odszkodowań: Otto, Berlin i Dittmann. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249)
 
-### Chata za sto talarów
+### Wścieklizna, licytacja i podział gruntów
 
-W połowie lat czterdziestych XIX wieku sąd wystawił na licytację chatę wdowy Marii Elisabeth Schmidt. Wyceniono ją na sto talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=38) W 1848 roku dzielono we wsi wspólne grunty. [31](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=410) Osiemnaście lat wcześniej padły tu cztery sztuki bydła. Zabiła je wścieklizna. [25](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=505)
+W 1830 roku padły we wsi cztery sztuki bydła. Zabiła je wścieklizna. [25](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=505) W połowie lat czterdziestych XIX wieku sąd wystawił na licytację chatę wdowy Marii Elisabeth Schmidt. Wyceniono ją na sto talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=38) W 1848 roku dzielono we wsi wspólne grunty. [31](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=410)
 
-### Karoline Schröder
+### Ucieczka Karoline Schröder
 
 Karoline Schröder ze Steinbornu miała 28 lat. Była robotnicą i wdową. W 1856 roku skazano ją na śmierć za udział w morderstwie. 24 listopada 1857 roku uciekła z więzienia w Chojnicach. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
@@ -118,9 +120,11 @@ List gończy w berlińskiej gazecie policyjnej. [32](https://www.digitale-samml
 
 List gończy podał, że ma jasne włosy, niebieskie oczy, czerwoną wzorzystą sukienkę i taką samą chustkę. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461) Potem go odwołano, bo uciekinierkę złapano. [33](https://www.digitale-sammlungen.de/de/view/bsb10795766?page=1434) Kto zginął i czy wyrok wykonano, nie wiemy.
 
+### Ferdinand Brümer skazany za rozbój
+
 W czerwcu 1863 roku urzędowy dziennik wydrukował listę skazanych. Jest na niej Ferdinand Brümer ze Steinbornu, właściciel chaty. Sąd przysięgłych w Chojnicach dał mu dziesięć lat ciężkiego więzienia za rozbój na drodze i ciężką kradzież. Za kradzież karano go już wcześniej. [97](https://archive.org/details/pbc.gda.pl.Nr_25_74774/page/n4) Powiatu na liście nie ma. W całej prowincji była jednak tylko jedna wieś o nazwie Steinborn. [98](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=606) Chodzi więc najpewniej o Słupię.
 
-### Pół na pół
+### Spis z 1871 roku i dwa wyznania
 
 W grudniu 1871 roku było tu 502 mieszkańców: 251 mężczyzn i 251 kobiet, 262 ewangelików i 240 katolików. Spośród starszych niż dziesięć lat 326 umiało czytać i pisać, a 43 nie. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
@@ -146,7 +150,13 @@ W 1885 roku zbierano po domach pieniądze na nowy szpital w Chojnicach. Tutaj
 
 17 lipca 1886 roku nad powiatem szła burza. Trwała od trzeciej do prawie szóstej po południu, z ulewą i gradem. Piorun uderzył w wieżę katolickiego kościoła w Słupi. Potłukł to i owo, ale nic się nie zapaliło. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5) W [Barkowie](https://adamzorib.github.io/barkowo/), Jaromierzu i [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) pioruny trafiły w domy. Część z nich spłonęła. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5)
 
-### Niedzielne popołudnie
+### Emil Zander
+
+Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [41](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W styczniu 1889 roku Zander ze Słupi, najpewniej ten sam, został zastępcą przewodniczącego w związku rolników ze Słupi, [Mosin](https://adamzorib.github.io/mosiny/) i [Bukowa](https://adamzorib.github.io/bukowo/). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+W 1895 roku Emil Zander zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
+
+### Zabójstwo robotnika Schmidta
 
 W niedzielę 9 lipca 1893 roku robotnik Johann Schmidt ze Słupi był w [Debrznie](https://adamzorib.github.io/debrzno/). Szły z nim trzy osoby. Przed hotelem Schliewego spotkali trzech parobków, których właśnie wyproszono z gospody Krügera. Jeden z nich, Johann Roß, wymachiwał otwartym nożem i groził, że jeszcze dziś kogoś zakłuje. Rzucił się na Schmidta „bez żadnego powodu”. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4)
 
@@ -157,12 +167,6 @@ Odepchnięto go kilka razy i powalono kijem. Wtedy drugi parobek przewrócił S
 Wiadomość z Debrzna w gazecie z Grudziądza, 13 lipca 1893 roku. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1)
 
 8 listopada sąd w Chojnicach skazał Johanna Roßa na sześć lat ciężkiego więzienia. Jego brat Ernst i August Wiese dostali po dwa lata. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4) Co stało się z rodziną Schmidta, nie wiemy.
-
-### Emil Zander
-
-Zander był gospodarzem, naczelnikiem gminy i urzędnikiem stanu cywilnego. [41](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=626) Trzymał też buhaja dla całej okolicy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) W 1895 roku zaproponował, żeby na wystawie bydła nie podpisywać zwierząt nazwiskami właścicieli. Chciał uniknąć nawet cienia stronniczości. Uznano to za niepraktyczne. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
-
-Wcześniej, w styczniu 1889 roku, Zander ze Słupi, najpewniej ten sam, został zastępcą przewodniczącego w związku rolników ze Słupi, [Mosin](https://adamzorib.github.io/mosiny/) i [Bukowa](https://adamzorib.github.io/bukowo/). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 ### Fałszywa przysięga
 
@@ -200,9 +204,17 @@ W sierpniu 1896 roku w Chojnicach sądzono robotnika Krumreia ze Słupi. Pier
 
 Sędzia zapytał, dlaczego. Krumrei odpowiedział, że druga żona już go nie chciała. Myślał też, że jeśli małżonkowie żyją osobno dziesięć albo dwanaście lat, to małżeństwo samo się kończy. Dostał rok ciężkiego więzienia. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n1)
 
-### Przed samym weselem
+### Pożar zabiera wyprawy ślubne
 
 8 listopada 1897 roku spalił się do końca dom zagrodnika Johanna Schlumma. Zginęła większość mebli i wypraw, które przygotowano dla dwóch siostrzenic albo bratanic. Obie niedługo miały wyjść za mąż. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_265_264806/page/n1)
+
+### Plan kolejki do Jastrowia
+
+Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez Dębnicę, Mosiny i Steinborn aż do Jastrowia. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+
+![Gwiazda](assets/mapa1938.webp)
+
+Steinborn na mapie 1∶25 000. Drogi rozchodzą się na wszystkie strony. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Trzeci głos
 
@@ -220,15 +232,7 @@ Był to może ten sam Fedtke, który w 1886 roku kupił we wsi gospodarstwo za
 
 W 1898 roku robotnik Gabriel przewoził świnie i zakaził sobie rękę. Nie zadbał o to na czas i zmarł tuż przed Bożym Narodzeniem. Zostawił żonę, sześcioro małych dzieci i 78-letniego ojca. [50](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368/page/n2/mode/1up)
 
-### Kolejka na papierze
-
-Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez Dębnicę, Mosiny i Steinborn aż do Jastrowia. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302) Na mapie z 1938 roku jej nie ma. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
-
-![Gwiazda](assets/mapa1938.webp)
-
-Steinborn na mapie 1∶25 000. Drogi rozchodzą się na wszystkie strony. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
-
-### 181 owiec
+### Piorun i 181 owiec
 
 W lipcu 1900 roku gazeta z Torunia podała, że piorun zapalił stodołę stojącą w polu. Należała do gospodarza Ignaza Musolfa ze Słupi. Spaliło się w niej 181 owiec. Ubezpieczenie pokryło tylko część szkody. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
 
@@ -244,23 +248,23 @@ Na 1 sierpnia 1900 roku wyznaczono początek dwóch przymusowych cechów w Deb
 
 Po polsku: przymusowy cech krawców w Debrznie. Miał objąć także Strzeczonę i Słupię. [102](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=162)
 
-### Lekcja przy armatach
+### Dzieci oglądają manewry
 
 17 września 1900 roku dzieci ze Słupi nie poszły do szkoły. Pod [Debrznem](https://adamzorib.github.io/debrzno/) odbywały się wielkie manewry i nauczyciele odwołali lekcje, żeby uczniowie mogli je zobaczyć. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
-### Miała być teologia
+### Uczniowie w Chojnicach i Debrznie
 
 August Otto, najpewniej ze Słupi, zdał maturę w Chojnicach w 1874 roku i wybrał teologię. Dwanaście lat później był nauczycielem w Toruniu. [88](https://archive.org/details/kpbc.umk.pl.567_konitz_programm_1874_210139/page/n53) [86](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
 
 Do szkoły w Debrznie było bliżej. Skończyli ją synowie tutejszych właścicieli: Albert Otto w 1880 roku, Julius Wordelmann w 1882, Arthur Kleps w 1901 i Erwin Kleps w 1910. Arthur chciał pracować w sądzie, a Erwin na kolei. [83](https://archive.org/details/kpbc.umk.pl.1754_Preusich_Friedland_VI__programm_der_1880_001_237053/page/n21) [84](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) [87](https://archive.org/details/kpbc.umk.pl.1774_Preusich_Friedland_Konigliches_Progymnasium_zu_1901_001_243525/page/n11) [89](https://archive.org/details/kpbc.umk.pl.1782_Preusich_Friedland_Konigliches_Progymnasium_zu_1910_001_243533/page/n9) Wordelmann podarował potem szkole pięć książek. [85](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
 
-### Kartka od naczelnika
+### Zebranie antysemitów w karczmie
 
 W niedzielę 17 maja 1903 roku w lokalu Krämera w Słupi przemawiał Böckler z Berlina. Zbliżały się wybory do parlamentu. Böckler występował w imieniu antysemitów, czyli ludzi, którzy z wrogości do Żydów zrobili program polityczny. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2)
 
 Zebranie miało zacząć się o piątej. Brakowało jednak zaświadczenia od naczelnika okręgu Hilgendorffa z Myśligoszczy i karczmarz się niepokoił. Zebranie otwarto więc i zaraz przerwano. Żandarm pojechał do Myśligoszczy i wrócił z kartką: wolno, ale o wpół do siódmej. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) Wiemy o tym tylko z gazety antysemitów. Napisała też o „żywych oklaskach”. Ilu ludzi przyszło, nie podała. To najpewniej ten sam Otto Böckler, którego w lipcu 1903 roku sąd ukarał grzywną za zniesławienie świadków. Pisze o tym [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900).
 
-### Osiemset mórg
+### Zander dzieli majątek na działki
 
 W czerwcu 1904 roku Emil Zander, najpewniej ten sam, który był naczelnikiem gminy, wystawił na sprzedaż osiemset mórg, czyli około dwustu hektarów. Majątek miał być podzielony na większe i mniejsze działki. Pośrednik, Philipp Isaacsohn z Berlina, zachwalał dobrą rolę, świetne łąki i pański dom. Dodał: „szkoła i kościół na miejscu”. We wtorek 14 czerwca od dziewiątej rano miał czekać na kupców w gospodzie Krämera. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5ZAL2YUYPHBDLLYKH4LSHCODSYB3LCN?issuepage=12)
 
@@ -284,7 +288,7 @@ Franz Arndt z 21. rezerwowego pułku piechoty był w czerwcu 1915 roku na li�
 
 W 1919 roku projekt granicy biegł na zachód od Steinbornu. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Wieś byłaby wtedy w Polsce. Ostatecznie została w Niemczech.
 
-### Dziesięć gęsi
+### Gęsi zza granicy
 
 Granica z Polską biegła teraz blisko. W listopadzie 1920 roku wydrukowano zarządzenie, które miało chronić zwierzęta przed chorobami. Drób z Polski wolno było wwozić tylko przez wyznaczone przejścia i w wyznaczonych godzinach, pod okiem weterynarza. Ulgę mieli mieszkańcy strefy przy granicy. Na własny użytek mogli bez tych formalności przywieźć do dziesięciu gęsi albo dziesięciu indyków, albo dwudziestu sztuk innego drobiu. Na żądanie pokazywali zaświadczenie z gminy, nie starsze niż osiem dni, że mieszkają w strefie i nie handlują drobiem. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
@@ -330,13 +334,13 @@ W lipcu 1939 roku studenci z Hamburga pomagali przy żniwach w powiecie. Odw
 
 ### Luty 1945
 
-„Widzieliśmy w Steinbornie i w stronę Mossina czarne chmury dymu”, wspominał jeden ze świadków. [57](https://archive.org/details/pommern1945eines0000lind) W książce o tych walkach mowa jest o zaciętym, daremnym oporze. [57](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk podaje, że wieś zajęto 24 lutego. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Losów mieszkańców jeszcze nie znamy. Przy kościele przetrwał pomnik poległych w pierwszej wojnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503)
+„Widzieliśmy w Steinbornie i w stronę Mossina czarne chmury dymu”, wspominał jeden ze świadków. Mossin to Mosiny. [57](https://archive.org/details/pommern1945eines0000lind) W książce o tych walkach mowa jest o zaciętym, daremnym oporze. [57](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk podaje, że wieś zajęto 24 lutego. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Losów mieszkańców jeszcze nie znamy. Przy kościele przetrwał pomnik poległych w pierwszej wojnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503)
 
 ## Od 1945 · Żonaci kontra kawalerowie
 
 ### Dziewięćdziesiąt sześć rodzin
 
-We wrześniu 1947 roku mieszkało tu 75 rodzin polskich i 21 ukraińskich. Te drugie przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Na 3 sierpnia 1966 roku gazeta zapowiedziała w Słupi ukraińskie kino objazdowe. Następnego dnia miało być w [Międzyborzu](https://adamzorib.github.io/miedzyborz/#zespol1966). [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Czy przyjechało, nie wiemy. W kościele w Słupi odprawia dziś także parafia greckokatolicka. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie)) Nabożeństwa w tym obrządku zaczęły się w Słupi w 1996 roku. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+We wrześniu 1947 roku mieszkało tu 75 rodzin polskich i 21 ukraińskich. Te drugie przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Na 3 sierpnia 1966 roku gazeta zapowiedziała w Słupi ukraińskie kino objazdowe. Następnego dnia miało być w [Międzyborzu](https://adamzorib.github.io/miedzyborz/#zespol1966). [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Czy przyjechało, nie wiemy.
 
 ### Błoto po osie
 
@@ -346,11 +350,11 @@ Na początku 1965 roku do Strzeczony nie było dobrej drogi. Na przedwiośniu i
 
 W 1968 roku budowlani z Chojnic postawili w [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) oborę na 180 krów w pół roku. „Rekordowe tempo”, chwaliła gazeta. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Była to pierwsza w województwie obora „typu toruńskiego”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615) W 1970 roku gazeta przypomniała inną oborę w Słupi. Ta „zawaliła się po 4 latach”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70213) W 1972 roku gazeta porównała dwie maszyny do usuwania obornika. Jedna działała od lat. Druga popsuła się „po kilku godzinach”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71439)
 
-### Janina Topór
+### Janina Topór o życiu w PGR
 
-W 1973 roku kobieta, która pracowała w tym PGR od dwudziestu lat, opowiadała, co się zmieniło: nowe domy, wodociągi, łazienki. „Wszyscy kupują lodówki, pralki, telewizory”. Dodała, że trzeba jeszcze uczulić ludzi na „brzydotę zaniedbanych obejść, bałagan i nieporządek”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
+W 1973 roku Janina Topór, która pracowała w tym PGR od dwudziestu lat, opowiadała, co się zmieniło: nowe domy, wodociągi, łazienki. „Wszyscy kupują lodówki, pralki, telewizory”. Dodała, że trzeba jeszcze uczulić ludzi na „brzydotę zaniedbanych obejść, bałagan i nieporządek”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
 
-### W pierwszej dziesiątce
+### Konkurs o obronności
 
 W październiku 1971 roku gazeta podała wyniki wojewódzkiego konkursu o obronności dla kół Związku Młodzieży Wiejskiej. Koło ze Słupi było w pierwszej dziesiątce. Drugie miejsce zajęła młodzież z Dębnicy. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272) Co trzeba było robić w tym konkursie, pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#kolo1970).
 
@@ -362,15 +366,23 @@ Latem 1971 roku szkoła w Słupi była w remoncie. [121](https://bibliotekacy
 
 W sierpniu 2003 roku gazeta opisała zlot motocykli w [Debrznie](https://adamzorib.github.io/debrzno/). Przyjechało ponad dwieście maszyn i czterystu ludzi. Popisy odbywały się zwykle na boisku w mieście. Tym razem dzierżawca boiska odmówił. Kto chciał je zobaczyć, musiał przyjechać na pas startowy koło Słupi. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74578)
 
+### Turnieje wsi i zawody strażaków
+
+W 1984 roku Słupia zmierzyła się ze Strzeczoną w turnieju wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W 2005 roku przyjechali goście z Myśligoszczy i Boboszewa. Panowie obierali ziemniaki plastikowymi nożami, a panie wbijały gwoździe. Młodzi strażacy polewali publiczność wodą. W przeciąganiu liny drużyna Słupi była nie do pokonania. Potem, już poza konkursem, grano w siatkówkę. Wygrała Myśligoszcz. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+
+Tego samego roku strażacy ochotnicy ze Słupi byli w zawodach gminy trzeci na cztery drużyny. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) W lipcu 2007 roku gazeta podała, że zajęli drugie miejsce. Wygrało Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
+
 ### Dożynki w październiku
 
 W 2005 roku wiejskie dożynki odbyły się w Słupi bardzo późno, najpewniej 1 października. Sołtys tłumaczył, że wcześniej nie było wolnych terminów. Bano się już złej pogody, więc bawiono się w świetlicy, a nie na dworze. Był wieniec i chleb z nowego ziarna. Wystąpiły dzieci i zespoły Słupianki i Gronowianki. Tańce, jak mówił sołtys, skończyły się późno w nocy. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
 
-### Kwadrans z wertepem
+### Grekokatolicy i wertep
+
+Nabożeństwa greckokatolickie zaczęły się w Słupi w 1996 roku. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 W styczniu 2006 roku, po wschodnich świętach Bożego Narodzenia, młodzi grekokatolicy z Człuchowa i Barkowa chodzili z wertepem, czyli po kolędzie. Śpiewali i grali scenki o narodzeniu Chrystusa. Dodali do nich coś jeszcze: przesiedlenie na Ziemie Odzyskane. Odwiedzili w sumie około 120 domów, u siebie i w Słupi. Ile ich było w samej Słupi, gazeta nie podała. W każdym domu byli około piętnastu minut. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
 
-W 2010 roku msza w obrządku wschodnim była w Słupi w niedziele o 12.30. Obie wspólnoty korzystały z jednego kościoła. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+W 2010 roku msza w obrządku wschodnim była w Słupi w niedziele o 12.30. Obie wspólnoty korzystały z jednego kościoła. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) Także dziś odprawia tu parafia greckokatolicka. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie))
 
 ### Koło Gospodyń
 
@@ -378,13 +390,7 @@ W 2006 roku Koło Gospodyń Wiejskich skończyło czterdzieści lat. Przez 39 
 
 Koło się nie rozpadło. Jego wyrób, „Stulinki Słupianki”, dostał w grudniu 2007 roku tytuł lokalnej marki. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504) W 2009 roku Słupianki śpiewały u siebie, na gminnych dożynkach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
 
-### Plastikowym nożem
-
-W 1984 roku Słupia zmierzyła się ze Strzeczoną w turnieju wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) W 2005 roku przyjechali goście z Myśligoszczy i Boboszewa. Panowie obierali ziemniaki plastikowymi nożami, a panie wbijały gwoździe. Młodzi strażacy polewali publiczność wodą. W przeciąganiu liny drużyna Słupi była nie do pokonania. Potem, już poza konkursem, grano w siatkówkę. Wygrała Myśligoszcz. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
-
-Tego samego roku strażacy ochotnicy ze Słupi byli w zawodach gminy trzeci na cztery drużyny. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) W lipcu 2007 roku gazeta podała, że zajęli drugie miejsce. Wygrało Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
-
-### Studnia z łognistą wodą
+### Wieniec ze Słupi wygrywa
 
 Na początku września 2008 roku gazeta opisała gminne dożynki na rynku w Debrznie. Sołtysi piłowali drewno, podnosili worki z ziarnem i „doili” butelkę. Jury obejrzało jedenaście wieńców. Pierwszą nagrodę dostała Słupia za wieniec w kształcie studni z „łognistą wodą”. Proboszcza z Debrzna urzekła, jak powiedział, pomysłowość twórców. Publiczność wolała wieniec z [Uniechowa](https://adamzorib.github.io/uniechow/). [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82575)
 
@@ -392,11 +398,15 @@ Na początku września 2008 roku gazeta opisała gminne dożynki na rynku w De
 
 Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2009 roku wyszli na nie „niemal wszyscy mieszkańcy”. Wyrywali krzaki i kosili trawę. Po kilku dniach sołtys Zbigniew Żugaj zwałował płytę własnym ciągnikiem. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
-11 lipca zagrano pierwsze od lat mecze. Żonaci wygrali z kawalerami 7:3. Potem Słupia zagrała z Myśligoszczą w siatkówkę. Tym razem wygrali gospodarze. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
+11 lipca zagrano pierwsze od lat mecze. Żonaci wygrali z kawalerami 7:3. Potem Słupia zagrała z Myśligoszczą w siatkówkę. Inaczej niż w 2005 roku wygrali gospodarze. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
-### Dziś
+### Kościół, kanalizacja i wiatraki
 
-Do listopada 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Dzwonu jednak nie używano. W lutym 2009 roku proboszcz mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Drewniane figurki, które kiedyś zdobiły kościoły w Słupi i Debrznie, pokazywało w 2003 roku muzeum w [Człuchowie](https://adamzorib.github.io/czluchow/). [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) W grudniu 2009 roku radni wpisali do planu gminy miejsca na wiatraki, między innymi koło Słupi. Więcej pisze o nich [kronika Cierzni](https://adamzorib.github.io/cierznie/#atom). [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Osiem lat wcześniej kandydat na burmistrza mówił, że zbiornik przeciwpożarowy w Słupi „pełni rolę szamba”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
+Drewniane figurki, które kiedyś zdobiły kościoły w Słupi i Debrznie, pokazywało w 2003 roku muzeum w [Człuchowie](https://adamzorib.github.io/czluchow/). [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) W lutym 2009 roku proboszcz ze Słupi mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Dlatego go nie używano. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Do listopada odnowiono ołtarz i ambonę i wymieniono okna. Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
+
+W 2002 roku kandydat na burmistrza mówił, że zbiornik przeciwpożarowy w Słupi „pełni rolę szamba”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) W grudniu 2009 roku radni wpisali do planu gminy miejsca na wiatraki, między innymi koło Słupi. Więcej pisze o nich [kronika Cierzni](https://adamzorib.github.io/cierznie/#atom). [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+
+W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
 
 ## Kalendarium
 
@@ -430,9 +440,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła zamawia krzyżacką kronikę. [24](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
-**24 XI 1857** — Karoline Schröder ucieka z więzienia. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
+**1848** — Podział wspólnych gruntów. [31](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=410)
 
-**VI 1863** — Ferdinand Brümer na liście skazanych. Najpewniej z tej wsi. [97](https://archive.org/details/pbc.gda.pl.Nr_25_74774/page/n4)
+**24 XI 1857** — Karoline Schröder ucieka z więzienia. [32](https://www.digitale-sammlungen.de/de/view/bsb10687610?page=461)
 
 **8 VIII 1870** — Ewangelicy zostają wpisani do parafii w Myśligoszczy. [35](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
@@ -446,21 +456,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 VII 1893** — Robotnik Johann Schmidt ginie od noża w Debrznie. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_265_246341/page/n4)
 
-**9 XI 1893** — Parobek ze Słupi skazany za fałszywą przysięgę. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_267_246344/page/n1)
-
 **11 XII 1893** — W stajni Emila Fedtkego ginie sześć koni i ponad dwieście owiec. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_293_246388/page/n4)
 
 **29 XII 1894** — Żandarm odkrywa złodziejską kryjówkę. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_001_257230/page/n2/mode/1up)
 
-**1895** — Zander i bydło bez nazwisk. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331)
-
-**V 1896** — Tysiąc marek na przygotowanie osuszenia łąk. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_116_257679/page/n4)
-
 **27 VII 1896** — Ogień niszczy zagrodę, gdy gospodarz jest na weselu syna. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_177_257740/page/n1)
-
-**VIII 1896** — Robotnik Krumrei skazany za podwójne małżeństwo. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n1)
-
-**8 XI 1897** — W pożarze giną wyprawy dwóch narzeczonych. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_265_264806/page/n1)
 
 **X 1898** — Plan lokalnej kolei przez wieś. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302)
 
@@ -469,8 +469,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1900** — W stodole zapalonej od pioruna ginie 181 owiec. [81](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_157_163422/page/n1)
 
 **1 VIII 1900** — Szewcy i krawcy mają należeć do cechów w Debrznie. [102](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=162)
-
-**17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 **17 V 1903** — Przemowa antysemity z Berlina i spór o zaświadczenie. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2)
 
@@ -486,11 +484,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1920** — Do dziesięciu gęsi na własny użytek wolno przywieźć przez granicę bez weterynarza. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
-**24 XI 1920** — Dziewczyna ze Słupi szuka posady u baronowej albo hrabiny. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ERC4JO422R6AT6W26Q6H2J7I5UNOK72H?issuepage=4)
-
 **1 V 1927** — 65 uczniów i dwóch nauczycieli. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
-
-**19 VIII 1929** — Wygasa firma karczmarza Emila Abrahama. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CBQ5GXF7SFQDK2QQRWEUKQCDA7THNW5S?issuepage=11)
 
 **26 III 1930** — Umiera weteran Kasimir Warmbier. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
 
@@ -504,8 +498,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII–XII 1968** — Obora na 180 krów w pół roku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
-**X 1971** — Koło młodzieży w pierwszej dziesiątce konkursu w województwie. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
-
 **VIII 1972** — Gazeta o nowym pawilonie szkoły. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71976)
 
 **IV 1973** — Pracownica opowiada o PGR. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72514)
@@ -514,23 +506,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2005** — Turniej wsi: ziemniaki obierane plastikowym nożem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
-**X 2005** — Gazeta o późnych dożynkach w świetlicy. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
-
 **I 2006** — Młodzi grekokatolicy chodzą z wertepem. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
 
 **VII 2006** — Czterdzieści lat Koła Gospodyń. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
 
-**VII 2007** — Strażacy ze Słupi drudzy w gminie. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
-
 **17 XII 2007** — „Stulinki Słupianki” zostają lokalną marką. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
-
-**IX 2008** — Gazeta: wieniec ze Słupi w kształcie studni wygrywa na gminnych dożynkach. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82575)
-
-**II 2009** — Proboszcz boi się używać dzwonu. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343)
 
 **11 VII 2009** — Pierwsze od lat mecze na boisku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
 **IX 2009** — Gminne dożynki w Słupi. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
+
+**2010** — Budowa kanalizacji. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660)
 
 ## Liczby, nazwy, osoby
 
