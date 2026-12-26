@@ -334,7 +334,7 @@ W lipcu 1939 roku studenci z Hamburga pomagali przy żniwach w powiecie. Odw
 
 ### Dziewięćdziesiąt sześć rodzin
 
-We wrześniu 1947 roku mieszkało tu 75 rodzin polskich i 21 ukraińskich. Te drugie przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W kościele w Słupi odprawia dziś także parafia greckokatolicka. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie)) Nabożeństwa w tym obrządku zaczęły się w Słupi w 1996 roku. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+We wrześniu 1947 roku mieszkało tu 75 rodzin polskich i 21 ukraińskich. Te drugie przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Na 3 sierpnia 1966 roku gazeta zapowiedziała w Słupi ukraińskie kino objazdowe. Następnego dnia miało być w [Międzyborzu](https://adamzorib.github.io/miedzyborz/#zespol1966). [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Czy przyjechało, nie wiemy. W kościele w Słupi odprawia dziś także parafia greckokatolicka. [1](https://pl.wikipedia.org/wiki/S%C5%82upia_(wojew%C3%B3dztwo_pomorskie)) Nabożeństwa w tym obrządku zaczęły się w Słupi w 1996 roku. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 ### Błoto po osie
 
@@ -382,7 +382,7 @@ Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2
 
 ### Dziś
 
-Do listopada 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Dzwonu jednak nie używano. W lutym 2009 roku proboszcz mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Osiem lat wcześniej kandydat na burmistrza mówił, że zbiornik przeciwpożarowy w Słupi „pełni rolę szamba”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
+Do listopada 2009 roku w kościele odnowiono ołtarz i ambonę i wymieniono okna. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Dzwonu jednak nie używano. W lutym 2009 roku proboszcz mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W grudniu 2009 roku radni wpisali do planu gminy miejsca na wiatraki, między innymi koło Słupi. Więcej pisze o nich [kronika Cierzni](https://adamzorib.github.io/cierznie/#atom). [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) Osiem lat wcześniej kandydat na burmistrza mówił, że zbiornik przeciwpożarowy w Słupi „pełni rolę szamba”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
 
 ## Kalendarium
 
@@ -1042,6 +1042,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960) · PL  
    S. 5: wiejskie dożynki w Słupi, wypowiedź sołtysa. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Głos Koszaliński, 31 VII 1966, nr 181 (4317)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) · PL  
+   S. 9: trasa kina objazdowego Ukraińskiego Towarzystwa Społeczno-Kulturalnego, Słupia 3 sierpnia. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   S. 6: plany budowy wiatraków w powiecie, gmina Debrzno. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
