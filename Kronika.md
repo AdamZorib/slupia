@@ -208,7 +208,7 @@ Opis głosowania Fedtkego, punkt 2. Fragment protestu wyborczego. [49](https://w
 
 Landrat stał tuż obok. Był kandydatem i zarazem szefem Fedtkego. „Całkiem zastraszony i zmieszany”, Fedtke za trzecim razem powiedział: Kersten. [49](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Tak to opisali przeciwnicy landrata. Komisja sejmu uznała, że to jeszcze nie był niedozwolony nacisk. Znalazła za to inne błędy: źle ogłoszono wynik i niesłusznie skreślono siedemnastu elektorów. [90](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) W marcu 1899 roku sejm unieważnił wybór landrata, ale w czerwcu wybrano go znowu. [91](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
 
-Był to może ten sam Fedtke, który dwanaście lat wcześniej kupił we wsi gospodarstwo za 66 tysięcy marek. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_239_139746)
+Był to może ten sam Fedtke, który w 1886 roku kupił we wsi gospodarstwo za 66 tysięcy marek. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_239_139746)
 
 ### Robotnik Gabriel
 
