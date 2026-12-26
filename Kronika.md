@@ -226,7 +226,7 @@ Do szkoły w Debrznie było bliżej. Skończyli ją synowie tutejszych właści
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 114 wpisów z miejscem Steinborn w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Steinbronn. To 94 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Albertus Schulz, Alois Otto, Franz Kurka, Emil Krüger, Ernst Hoffmann, Joseph Mathews, Richard Dittmann. Z 1916 roku: Gustav Schmidt III, Oskar Albrecht, Karl Hellwig, Johann Michael Voelz. Z 1917 roku: Gustav Schaffranke, Johannes Schütt, Franz Wollschläger, Eduard Nast, Emil Wenzel, Johann Bartel, Friedrich Dux. Z 1918 roku: Konrad Zander, Johann Wolter, Johann Voelz, Marinus Pisall, Gustav Wenzlaff, Albert Köplin, Karl Kasischke. Z 1919 roku: Albert Wolter. Przy nazwisku Karl Hellwig późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [96](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1915 roku: Albertus Schulz, Alois Otto, Franz Kurka, Emil Krüger, Ernst Hoffmann, Joseph Mathews, Richard Dittmann. Z 1916 roku: Gustav Schmidt III, Oskar Albrecht, Karl Hellwig, Johann Michael Voelz. Z 1917 roku: Gustav Schaffranke, Johannes Schütt, Franz Wollschläger, Eduard Nast, Emil Wenzel, Johann Bartel, Friedrich Dux. Z 1918 roku: Konrad Zander, Johann Wolter, Johann Voelz, Marinus Pisall, Gustav Wenzlaff, Albert Köplin, Karl Kasischke. Z 1919 roku: Albert Wolter. Przy nazwisku Karl Hellwig późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [96](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Franz Arndt z 21. rezerwowego pułku piechoty był w czerwcu 1915 roku na liście rannych, a we wrześniu na liście zaginionych. [96](https://doi.org/10.5281/zenodo.18330751) To najpewniej ten sam człowiek. W lutym 1919 roku to nazwisko stoi wśród zaginionych jeszcze raz, ale przy innym pułku. [96](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -842,7 +842,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    List czytelnika z Debrzna z 17 września: dzieci ze Słupi mają wolne z powodu manewrów — Odczyt ze skanu · XII 2026
 
 96. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 114 wpisów z miejscem Steinborn, Kreis Schlochau, 94 różne nazwiska z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Steinbronn. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 114 wpisów z miejscem Steinborn, Kreis Schlochau, 94 różne nazwiska z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Steinbronn. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
