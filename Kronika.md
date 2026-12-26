@@ -529,7 +529,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1847 | 342 | 50 domów. [30](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=63) |
-| przed 1867 | 469 | Druk z 1868 roku. 64 domy. [34](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1864 | 469 | Druk z 1868 roku. 64 domy. [34](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
 | 1867 | 524 | Spis z 3 grudnia. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 502 | 68 domów. 262 ewangelików, 240 katolików. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 573 | 75 domów. 344 ewangelików, 229 katolików. [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
