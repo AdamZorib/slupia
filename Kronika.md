@@ -202,7 +202,7 @@ Jesienią 1898 roku planowano lokalną kolej z Człuchowa przez [Dębnicę](ht
 
 ![Gwiazda](assets/mapa1938.webp)
 
-Steinborn na mapie 1∶25 000. Drogi rozchodzą się na wszystkie strony. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Steinborn na mapie 1∶25 000. Drogi rozchodzą się na wszystkie strony. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### 181 owiec
 
@@ -221,6 +221,14 @@ Notatka w gazecie z Torunia, 8 lipca 1900 roku. [81](https://archive.org/deta
 August Otto, najpewniej ze Słupi, zdał maturę w Chojnicach w 1874 roku i wybrał teologię. Dwanaście lat później był nauczycielem w Toruniu. [88](https://archive.org/details/kpbc.umk.pl.567_konitz_programm_1874_210139/page/n53) [86](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
 
 Do szkoły w Debrznie było bliżej. Skończyli ją synowie tutejszych właścicieli: Albert Otto w 1880 roku, Julius Wordelmann w 1882, Arthur Kleps w 1901 i Erwin Kleps w 1910. Arthur chciał pracować w sądzie, a Erwin na kolei. [83](https://archive.org/details/kpbc.umk.pl.1754_Preusich_Friedland_VI__programm_der_1880_001_237053/page/n21) [84](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) [87](https://archive.org/details/kpbc.umk.pl.1774_Preusich_Friedland_Konigliches_Progymnasium_zu_1901_001_243525/page/n11) [89](https://archive.org/details/kpbc.umk.pl.1782_Preusich_Friedland_Konigliches_Progymnasium_zu_1910_001_243533/page/n9) Wordelmann podarował potem szkole pięć książek. [85](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 114 wpisów z miejscem Steinborn w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Steinbronn. To 94 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Albertus Schulz, Alois Otto, Franz Kurka, Emil Krüger, Ernst Hoffmann, Joseph Mathews, Richard Dittmann. Z 1916 roku: Gustav Schmidt III, Oskar Albrecht, Karl Hellwig, Johann Michael Voelz. Z 1917 roku: Gustav Schaffranke, Johannes Schütt, Franz Wollschläger, Eduard Nast, Emil Wenzel, Johann Bartel, Friedrich Dux. Z 1918 roku: Konrad Zander, Johann Wolter, Johann Voelz, Marinus Pisall, Gustav Wenzlaff, Albert Köplin, Karl Kasischke. Z 1919 roku: Albert Wolter. Przy nazwisku Karl Hellwig późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [96](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Franz Arndt z 21. rezerwowego pułku piechoty był w czerwcu 1915 roku na liście rannych, a we wrześniu na liście zaginionych. [96](https://doi.org/10.5281/zenodo.18330751) To najpewniej ten sam człowiek. W lutym 1919 roku to nazwisko stoi wśród zaginionych jeszcze raz, ale przy innym pułku. [96](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Czarny dym
 
@@ -359,6 +367,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 **4 XII 1914** — Rodzi się Maria Riemer, późniejsza lekarka. [82](https://archive.org/details/IA41550812_0134/page/n66)
+
+**1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [96](https://doi.org/10.5281/zenodo.18330751)
 
 **1919** — Projekt granicy na zachód od wsi. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212)
 
@@ -610,7 +620,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Dwaj sołtysi w 1760 r.: Michael Otto i Balthasar Wagner; puste gospodarstwa oddawane niemieckim osadnikom po trzy łany. — Tekst rozpoznany maszynowo · XII 2026
 
 22. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów 1796–1802: wieś na skrzyżowaniu dróg, przy trakcie z Pr. Friedland do Człuchowa. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów 1796–1802: wieś na skrzyżowaniu dróg, przy trakcie z Pr. Friedland do Człuchowa. — Odczyt ze skanu · XII 2026
 
 23. [Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder, 1883](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194) · DE  
    Nauczyciel Martin Müller uczył cztery lata w Steinbornie, zanim w 1805 r. przeszedł do Buchholz. — Tekst rozpoznany maszynowo · XII 2026
@@ -670,7 +680,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Emil Zander, gospodarz i przełożony gminy w Steinbornie, urzędnikiem stanu cywilnego okręgu Mossin. — Tekst rozpoznany maszynowo · XII 2026
 
 42. [Thorner Presse, październik 1886, nr 239](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_239_139746) · DE  
-   Korespondencja z Pr. Friedland z 10 X: Gustav Fedtke kupuje gospodarstwo Augusta Kuchenbeckera w Steinbornie za 66 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+   Korespondencja z Pr. Friedland z 10 X: Gustav Fedtke kupuje gospodarstwo Augusta Kuchenbeckera w Steinbornie za 66 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 43. [Sprawozdanie o rolnictwie Prus Zachodnich, 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34486.156925847) · DE  
    Wykaz stacji buhajów: Steinborn, Zander, 1887, 300 marek. — Tekst rozpoznany maszynowo · XII 2026
@@ -830,6 +840,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [„Der Gesellige”, Grudziądz, nr 220, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4) · DE  
    List czytelnika z Debrzna z 17 września: dzieci ze Słupi mają wolne z powodu manewrów — Odczyt ze skanu · XII 2026
+
+96. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 114 wpisów z miejscem Steinborn, Kreis Schlochau, 94 różne nazwiska z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Steinbronn. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
