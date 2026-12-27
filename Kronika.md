@@ -16,7 +16,7 @@ Pierwszy ślad wsi jest z 1358 roku, w dokumencie sąsiedniej [Strzeczony](ht
 
 Dokument dla Herburta ze Schildbergu, druk z 1921 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W zamian miał wysyłać na wojnę dwóch lekkozbrojnych, pomagać przy budowie zamków i oddawać co roku dwa funty wosku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W zamian miał wysyłać na wojnę dwóch ludzi w zbroi, pomagać przy budowie zamków i oddawać co roku dwa funty wosku oraz korzec owsa od łanu. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Pomiar
 
