@@ -8,7 +8,9 @@ Słupia leży w gminie Debrzno. Schodzi się tu kilka dróg i z góry wieś w
 
 ### Herburt ze Schildbergu
 
-Pierwszy ślad wsi jest z 1358 roku, w dokumencie sąsiedniej [Strzeczony](https://adamzorib.github.io/strzeczona/). Wspomniano tam człowieka o imieniu Bortchin „ze Steynborn”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 6 listopada 1374 roku wielki mistrz dał swojemu „wiernemu” panu Herburtowi sto [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) w dwóch wsiach, Schildbergu, dzisiejszym Podlasiu, i Steinbornie. Herburt mógł też wybierać proboszcza. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Pierwszy ślad wsi jest z 1358 roku, w dokumencie sąsiedniej [Strzeczony](https://adamzorib.github.io/strzeczona/). Wspomniano tam człowieka o imieniu Bortchin „ze Steynborn”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 6 listopada 1374 roku wielki mistrz dał swojemu „wiernemu” panu Herburtowi sto [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) w dwóch wsiach, Schildbergu, dzisiejszym Kamieniu, i Steinbornie. Herburt mógł też wybierać proboszcza. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-105)
 
 ![„Sto łanów w tych dwóch wsiach”](assets/nadanie1374.webp)
 
@@ -20,6 +22,8 @@ W zamian miał wysyłać na wojnę dwóch lekkozbrojnych, pomagać przy budowie
 
 W 1382 roku komtur kazał zmierzyć pola. Okazało się, że wieś ma o trzynaście łanów więcej, niż zapisano. Komtur oddał je chłopom, „żeby ich podział pól nie został zniszczony”. Nie był to jednak prezent. Czynsz z tych łanów mieli płacić Herbortkemu, tak jak z innych. Była to nagroda dla niego za wierną służbę. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Herbortke to najpewniej ten sam Herburt co w 1374 roku. [7](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-139)
+
 Dokument mówi też, co dalej. Gdyby kiedyś znalazła się następna nadwyżka, nikt jej chłopom nie odbierze. Gdyby ziemi zabrakło, nikt nie dopłaci. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Trzynaście łanów ponad”](assets/pomiar1382.webp)
@@ -28,7 +32,9 @@ Słowa XIII huben oberig stoją w siódmym wierszu dokumentu. Druk z 1921 rok
 
 ### Kawałek folwarku
 
-21 września 1412 roku, dwa lata po Grunwaldzie, komtur dał „naszym miłym mieszkańcom” sześć łanów krzyżackiego folwarku i trzy ogrody. Płacili za to sześć [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+21 września 1412 roku, dwa lata po Grunwaldzie, komtur dał „naszym miłym mieszkańcom” sześć łanów krzyżackiego folwarku. Płacili za to sześć [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie, ale z tych łanów nie musieli odrabiać pracy dla zamku ani płacić biskupowi. Wyjątkiem była wojna i potrzeba kraju. Do pomocy dostali jeszcze trzy ogrody. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-164)
 
 Te sześć łanów miało długie życie. W 1648 roku pan Kiedrowski płaci od nich sześć złotych. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491) W 1664 roku znowu: sześć łanów, sześć złotych, „za prawem krzyżackim”. [17](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) To najpewniej wciąż ta sama ziemia.
 
@@ -294,7 +300,7 @@ W 1919 roku projekt granicy biegł na zachód od Steinbornu. [53](https://polo
 
 Granica z Polską biegła teraz blisko. W listopadzie 1920 roku wydrukowano zarządzenie, które miało chronić zwierzęta przed chorobami. Drób z Polski wolno było wwozić tylko przez wyznaczone przejścia i w wyznaczonych godzinach, pod okiem weterynarza. Ulgę mieli mieszkańcy strefy przy granicy. Na własny użytek mogli bez tych formalności przywieźć do dziesięciu gęsi albo dziesięciu indyków, albo dwudziestu sztuk innego drobiu. Na żądanie pokazywali zaświadczenie z gminy, nie starsze niż osiem dni, że mieszkają w strefie i nie handlują drobiem. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
-Strefa zaczynała się na drodze ze [Starzna](https://adamzorib.github.io/starzno/) przez Człuchów i Słupię do Debrzna. Wsie przy tej drodze też do niej należały. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2) W 1930 roku zachodnim skrajem drogi z Człuchowa do Słupi biegła także linia strefy celnej. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
+Strefa zaczynała się na drodze ze [Starzna](https://adamzorib.github.io/starzno/) przez [Koczałę](https://adamzorib.github.io/koczala/), [Przechlewo](https://adamzorib.github.io/przechlewo/), Człuchów i Słupię do Debrzna. Wsie przy tej drodze też do niej należały. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2) W 1930 roku zachodnim skrajem drogi z Człuchowa do Słupi biegła także linia strefy celnej. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
 ### U baronowej albo hrabiny
 
@@ -336,7 +342,9 @@ W lipcu 1939 roku studenci z Hamburga pomagali przy żniwach w powiecie. Odw
 
 ### Luty 1945
 
-„Widzieliśmy w Steinbornie i w stronę Mossina czarne chmury dymu”, wspominał jeden ze świadków. Mossin to Mosiny. [57](https://archive.org/details/pommern1945eines0000lind) W książce o tych walkach mowa jest o zaciętym, daremnym oporze. [57](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk podaje, że wieś zajęto 24 lutego. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Losów mieszkańców jeszcze nie znamy. Przy kościele przetrwał pomnik poległych w pierwszej wojnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503)
+W czasie wojny Niemcy sprowadzili do Słupi na przymusowe roboty 22 Polaków. Tak podaje strona gminy. [132](https://debrzno.pl/miasto/miasto-i-gmina/solectwa/slupia/) Ich nazwisk nie znamy.
+
+„Widzieliśmy w Steinbornie i w stronę Mossina czarne chmury dymu”, wspominał jeden ze świadków. Mossin to Mosiny. [57](https://archive.org/details/pommern1945eines0000lind) W książce o tych walkach mowa jest o zaciętym, daremnym oporze. [57](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk podaje, że wieś zajęto 24 lutego. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Losów mieszkańców jeszcze nie znamy. Przy kościele przetrwał pomnik poległych w pierwszej wojnie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503) Strona gminy opowiada o nim więcej. Pomnik jest z 1925 roku, ale przez jakiś czas leżał w ziemi. Wydobyto go w 1997 roku i postawiono na dawnym cmentarzu ewangelickim. Trzy lata później go odnowiono. [132](https://debrzno.pl/miasto/miasto-i-gmina/solectwa/slupia/) Kto go zakopał i kiedy, nie wiemy. Nie wiemy też, czy ten cmentarz jest przy kościele, czy źródła się różnią.
 
 ## Od 1945 · Żonaci kontra kawalerowie
 
@@ -404,11 +412,13 @@ Klub piłkarski „Błękitni” upadł razem z PGR. Boisko zarosło. 27 maja 2
 
 ### Kościół, kanalizacja i wiatraki
 
-Drewniane figurki, które kiedyś zdobiły kościoły w Słupi i Debrznie, pokazywało w 2003 roku muzeum w [Człuchowie](https://adamzorib.github.io/czluchow/). [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) W lutym 2009 roku proboszcz ze Słupi mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Dlatego go nie używano. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Do listopada odnowiono ołtarz i ambonę i wymieniono okna. Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
+Drewniane figurki, które kiedyś zdobiły kościoły w Słupi i Debrznie, pokazywało w 2003 roku muzeum w [Człuchowie](https://adamzorib.github.io/czluchow/). [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) W lutym 2009 roku proboszcz ze Słupi mówił, że wieża odchodzi od kościoła i dzwon mógłby spaść. Dlatego go nie używano. Gazeta podała wtedy, że kościół jest z 1712 roku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) W rejestrze zabytków jest rok 1736. [110](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) Dach i wieżę krył dawniej gont, czyli drewniane deseczki. W 1926 roku kościół gruntownie odnowiono, a w 1987 wymieniono pokrycie dachu i wieży. [133](https://turystyka.debrzno.pl/kosciol-w-slupi/) Do listopada odnowiono ołtarz i ambonę i wymieniono okna. Remont całego kościoła miał kosztować półtora miliona złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 W 2002 roku kandydat na burmistrza mówił, że zbiornik przeciwpożarowy w Słupi „pełni rolę szamba”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W 2010 roku budowano tu kanalizację. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) W grudniu 2009 roku radni wpisali do planu gminy miejsca na wiatraki, między innymi koło Słupi. Więcej pisze o nich [kronika Cierzni](https://adamzorib.github.io/cierznie/#atom). [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
 
 W 2009 roku radny mówił, że Słupia jest drugą co do wielkości wsią gminy, po [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) W 2021 roku miała 377 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Slupia_debrzno_pomorskie)
+
+We wrześniu 2026 roku mieszkańcy gminy Debrzno głosowali, na co wydać część pieniędzy w 2027 roku. Do wyboru było dziewięć pomysłów. Najwięcej głosów, 278, dostało odnowienie placu zabaw w Słupi. [135](https://debrzno.pl/wyniki-glosowania-w-ramach-budzetu-obywatelskiego-gminy-debrzno-na-2027-rok/) Mają tam stanąć nowe urządzenia, między innymi zjeżdżalnia, huśtawki i bujaki, a także ławki. [134](https://debrzno.pl/zapraszamy-do-glosowania-na-projekty-budzetu-obywatelskiego-2027/)
 
 ## Kalendarium
 
@@ -508,6 +518,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1996** — Pierwsze nabożeństwa greckokatolickie w Słupi. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
+**1997** — Pomnik poległych wykopany z ziemi. [132](https://debrzno.pl/miasto/miasto-i-gmina/solectwa/slupia/)
+
 **VII 2005** — Turniej wsi: ziemniaki obierane plastikowym nożem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
 **I 2006** — Młodzi grekokatolicy chodzą z wertepem. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
@@ -521,6 +533,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 2009** — Gminne dożynki w Słupi. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
 
 **2010** — Budowa kanalizacji. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660)
+
+**IX 2026** — Odnowienie placu zabaw w Słupi wygrywa głosowanie w gminie. [135](https://debrzno.pl/wyniki-glosowania-w-ramach-budzetu-obywatelskiego-gminy-debrzno-na-2027-rok/)
 
 ## Liczby, nazwy, osoby
 
@@ -606,7 +620,7 @@ Jej dokument z 1358 roku pierwszy wspomina o Słupi. [3](https://polona.pl/pr
 
 Tu mieszkańcy Słupi musieli mleć zboże. Tu sołtys mógł łowić ryby. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Ma [własną kronikę](https://adamzorib.github.io/chrzastowo/).
 
-### Podlasie (Schildberg)
+### Kamień (Schildberg)
 
 W 1374 roku jedno nadanie objęło Schildberg i Słupię. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -1075,6 +1089,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 131. [Amtsblatt der Regierung zu Marienwerder, 1828](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85) · DE  
    S. 47: wypłaty dla pogorzelców, Steinborn: Johann Klebs i George Otto. — Odczyt ze skanu · XII 2026
 
+132. [Gmina Debrzno, strona sołectwa Słupia](https://debrzno.pl/miasto/miasto-i-gmina/solectwa/slupia/) · PL  
+   Pomnik z 1925 roku, wykopany w 1997 i odnowiony w 2000 roku. 22 Polaków na robotach przymusowych. — Strona internetowa · XII 2026
+
+133. [Turystyka w gminie Debrzno, kościół w Słupi](https://turystyka.debrzno.pl/kosciol-w-slupi/) · PL  
+   Gont, odnowienie w 1926 roku i nowe pokrycie dachu w 1987 roku. — Strona internetowa · XII 2026
+
+134. [Gmina Debrzno, 10 IX 2026](https://debrzno.pl/zapraszamy-do-glosowania-na-projekty-budzetu-obywatelskiego-2027/) · PL  
+   Dziewięć pomysłów do budżetu obywatelskiego, wśród nich odnowienie placu zabaw w Słupi. — Strona internetowa · XII 2026
+
+135. [Gmina Debrzno, 28 IX 2026](https://debrzno.pl/wyniki-glosowania-w-ramach-budzetu-obywatelskiego-gminy-debrzno-na-2027-rok/) · PL  
+   Tabela wyników: odnowienie placu zabaw w Słupi na pierwszym miejscu, 278 głosów. — Strona internetowa · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1358–1696 znamy z wydań drukowanych, nie z oryginałów. „Kamienne źródło” to nasze tłumaczenie dawnej nazwy. Relacje z lat 1878 i 1898 pisali ludzie zaangażowani w spór, dlatego podajemy, czyj to głos. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1358–1696 znamy z wydań drukowanych, nie z oryginałów. „Kamienne źródło” to nasze tłumaczenie dawnej nazwy. Relacje z lat 1878 i 1898 pisali ludzie zaangażowani w spór, dlatego podajemy, czyj to głos. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Słupi, w: Ziemia Czarne, https://adamzorib.github.io/slupia/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
