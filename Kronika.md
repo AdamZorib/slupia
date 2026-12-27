@@ -58,7 +58,7 @@ W 1474 roku Słupi i pięciu innym wsiom kazano mleć zboże u Hansa Schofus
 
 ### Kościół zmienia wyznanie
 
-W 1570 roku wieś miała kościół, dwie karczmy i jednego rzemieślnika. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) W XVI wieku starosta Latalski oddał ten kościół swojemu ewangelickiemu kaznodziei z Człuchowa. Razem z nim jeszcze pięć innych. [15](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W 1609 roku skończyły się w Człuchowie ewangelickie nabożeństwa. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) W 1617 roku dekret włączył kościół w Słupi do katolickiej parafii w Debrznie. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+W 1570 roku wieś miała kościół, dwie karczmy i jednego rzemieślnika. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) 1 listopada tego samego roku starosta Stanisław Latalski oddał ten kościół swojemu ewangelickiemu kaznodziei z [Człuchowa](https://adamzorib.github.io/czluchow/#elard). Razem z nim jeszcze pięć innych. [15](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W 1609 roku skończyły się w Człuchowie ewangelickie nabożeństwa. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) W 1617 roku dekret włączył kościół w Słupi do katolickiej parafii w Debrznie. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
 
 W 1695 roku proboszcz dojeżdżał co drugą niedzielę. Kasy kościoła pilnował sołtys. Kościelny ogród dzierżawił karczmarz Wawrzyniec Bricke, za jeden złoty. Kto uprawiał ziemię proboszcza, płacił od łanu dziesięć złotych, dwie kury i gęś. [19](https://polona.pl/preview/2ef4993f-1607-403d-81a4-b39518330491)
 
@@ -288,7 +288,7 @@ Franz Arndt z 21. rezerwowego pułku piechoty był w czerwcu 1915 roku na li�
 
 ### Prawie w Polsce
 
-W 1919 roku projekt granicy biegł na zachód od Steinbornu. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Wieś byłaby wtedy w Polsce. Ostatecznie została w Niemczech.
+W 1919 roku projekt granicy biegł na zachód od Steinbornu. [53](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Wieś byłaby wtedy w Polsce, tak jak [Debrzno](https://adamzorib.github.io/debrzno/#granica1919). Ostatecznie została w Niemczech.
 
 ### Gęsi zza granicy
 
